@@ -1,7 +1,33 @@
 {
-  "updated_at": "2026-11-22T12:44:40.012874",
-  "total": 317,
+  "updated_at": "2026-11-29T13:25:11.321715",
+  "total": 321,
   "performances": [
+    {
+      "title": "Škola Ypsilon",
+      "theater_name": "Studio Ypsilon",
+      "city": "Praha",
+      "region": "Praha",
+      "source_url": "https://www.i-divadlo.cz/divadlo/studio-ypsilon/skola-ypsilon",
+      "editorial_rating": null,
+      "user_rating": 100.0,
+      "cqi": 100.0,
+      "review_count": 1,
+      "is_critic_verified": false,
+      "rating_confidence": "user_only",
+      "dates": [
+        {
+          "text": "1.12 | 10:00 | Vyprodáno",
+          "date": "2026-12-01",
+          "time": "10:00"
+        },
+        {
+          "text": "28.1 | 10:00 | Poslední vstupenky",
+          "date": "2027-01-28",
+          "time": "10:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T12:05:05.929219"
+    },
     {
       "title": "Lovci české minulosti",
       "theater_name": "Studio Ypsilon",
@@ -26,100 +52,12 @@
           "time": "10:00"
         },
         {
-          "text": "27.1 | 10:00 | Vyprodáno",
+          "text": "27.1 | 10:00 | Poslední vstupenky",
           "date": "2027-01-27",
           "time": "10:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:20:27.530730"
-    },
-    {
-      "title": "Škola Ypsilon",
-      "theater_name": "Studio Ypsilon",
-      "city": "Praha",
-      "region": "Praha",
-      "source_url": "https://www.i-divadlo.cz/divadlo/studio-ypsilon/skola-ypsilon",
-      "editorial_rating": null,
-      "user_rating": 100.0,
-      "cqi": 100.0,
-      "review_count": 1,
-      "is_critic_verified": false,
-      "rating_confidence": "user_only",
-      "dates": [
-        {
-          "text": "1.12 | 10:00 | Vyprodáno",
-          "date": "2026-12-01",
-          "time": "10:00"
-        },
-        {
-          "text": "28.1 | 10:00 | Vyprodáno",
-          "date": "2027-01-28",
-          "time": "10:00"
-        }
-      ],
-      "scraped_at": "2026-11-22T11:20:39.472283"
-    },
-    {
-      "title": "Kubula a Kuba Kubikula",
-      "theater_name": "Národní divadlo Brno",
-      "city": "Brno",
-      "region": "Jihomoravský kraj",
-      "source_url": "https://www.i-divadlo.cz/divadlo/narodni-divadlo-brno/kubula-a-kuba-kubikula",
-      "editorial_rating": null,
-      "user_rating": 100.0,
-      "cqi": 100.0,
-      "review_count": 5,
-      "is_critic_verified": false,
-      "rating_confidence": "user_only",
-      "dates": [
-        {
-          "text": "7.12 | 10:00 | Zadáno pro školy. Případná volná místa uvolňujeme do prodeje nejdříve měsíc před představením.",
-          "date": "2026-12-07",
-          "time": "10:00"
-        },
-        {
-          "text": "19.12 | 15:00",
-          "date": "2026-12-19",
-          "time": "15:00"
-        },
-        {
-          "text": "15.1 | 10:00 | Zadáno pro školy. Případná volná místa uvolňujeme do prodeje nejdříve měsíc před představením.",
-          "date": "2027-01-15",
-          "time": "10:00"
-        },
-        {
-          "text": "4.2 | 10:00 | Zadáno pro školy. Případná volná místa uvolňujeme do prodeje nejdříve měsíc před představením.",
-          "date": "2027-02-04",
-          "time": "10:00"
-        },
-        {
-          "text": "7.2 | 15:00",
-          "date": "2027-02-07",
-          "time": "15:00"
-        }
-      ],
-      "scraped_at": "2026-11-22T11:42:06.989093"
-    },
-    {
-      "title": "Maska",
-      "theater_name": "Národní divadlo Brno",
-      "city": "Brno",
-      "region": "Jihomoravský kraj",
-      "source_url": "https://www.i-divadlo.cz/divadlo/narodni-divadlo-brno/maska",
-      "editorial_rating": null,
-      "user_rating": 100.0,
-      "cqi": 100.0,
-      "review_count": 1,
-      "is_critic_verified": false,
-      "rating_confidence": "user_only",
-      "dates": [
-        {
-          "text": "4.4 | 18:00 | Balet",
-          "date": "2027-04-04",
-          "time": "18:00"
-        }
-      ],
-      "scraped_at": "2026-11-22T11:43:03.673662"
+      "scraped_at": "2026-11-29T12:06:28.721418"
     },
     {
       "title": "Prodaná nevěsta",
@@ -160,7 +98,69 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:45:05.412100"
+      "scraped_at": "2026-11-29T12:24:21.652860"
+    },
+    {
+      "title": "Kubula a Kuba Kubikula",
+      "theater_name": "Národní divadlo Brno",
+      "city": "Brno",
+      "region": "Jihomoravský kraj",
+      "source_url": "https://www.i-divadlo.cz/divadlo/narodni-divadlo-brno/kubula-a-kuba-kubikula",
+      "editorial_rating": null,
+      "user_rating": 100.0,
+      "cqi": 100.0,
+      "review_count": 5,
+      "is_critic_verified": false,
+      "rating_confidence": "user_only",
+      "dates": [
+        {
+          "text": "7.12 | 10:00 | Zadáno pro školy. Případná volná místa uvolňujeme do prodeje nejdříve měsíc před představením.",
+          "date": "2026-12-07",
+          "time": "10:00"
+        },
+        {
+          "text": "19.12 | 15:00",
+          "date": "2026-12-19",
+          "time": "15:00"
+        },
+        {
+          "text": "15.1 | 10:00 | Zadáno pro školy. Případná volná místa uvolňujeme do prodeje nejdříve měsíc před představením.",
+          "date": "2027-01-15",
+          "time": "10:00"
+        },
+        {
+          "text": "4.2 | 10:00 | Zadáno pro školy. Případná volná místa uvolňujeme do prodeje nejdříve měsíc před představením.",
+          "date": "2027-02-04",
+          "time": "10:00"
+        },
+        {
+          "text": "7.2 | 15:00",
+          "date": "2027-02-07",
+          "time": "15:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T12:26:52.862250"
+    },
+    {
+      "title": "Maska",
+      "theater_name": "Národní divadlo Brno",
+      "city": "Brno",
+      "region": "Jihomoravský kraj",
+      "source_url": "https://www.i-divadlo.cz/divadlo/narodni-divadlo-brno/maska",
+      "editorial_rating": null,
+      "user_rating": 100.0,
+      "cqi": 100.0,
+      "review_count": 1,
+      "is_critic_verified": false,
+      "rating_confidence": "user_only",
+      "dates": [
+        {
+          "text": "4.4 | 18:00 | Balet",
+          "date": "2027-04-04",
+          "time": "18:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T12:27:44.662728"
     },
     {
       "title": "Láznění",
@@ -175,16 +175,6 @@
       "is_critic_verified": false,
       "rating_confidence": "user_only",
       "dates": [
-        {
-          "text": "26.11 | 10:00",
-          "date": "2026-11-26",
-          "time": "10:00"
-        },
-        {
-          "text": "26.11 | 11:30",
-          "date": "2026-11-26",
-          "time": "11:30"
-        },
         {
           "text": "12.1 | 10:00",
           "date": "2027-01-12",
@@ -206,7 +196,7 @@
           "time": "11:30"
         }
       ],
-      "scraped_at": "2026-11-22T12:32:02.965491"
+      "scraped_at": "2026-11-29T13:13:22.638195"
     },
     {
       "title": "Verneovka",
@@ -237,7 +227,7 @@
           "time": "10:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:32:47.601485"
+      "scraped_at": "2026-11-29T13:13:54.277400"
     },
     {
       "title": "Les Misérables (Bídníci)",
@@ -248,25 +238,10 @@
       "editorial_rating": 98.0,
       "user_rating": 93.0,
       "cqi": 96.5,
-      "review_count": 67,
+      "review_count": 69,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "27.11 | 18:30",
-          "date": "2026-11-27",
-          "time": "18:30"
-        },
-        {
-          "text": "28.11 | 14:00",
-          "date": "2026-11-28",
-          "time": "14:00"
-        },
-        {
-          "text": "28.11 | 18:00",
-          "date": "2026-11-28",
-          "time": "18:00"
-        },
         {
           "text": "29.11 | 18:00",
           "date": "2026-11-29",
@@ -311,9 +286,24 @@
           "text": "6.12 | 18:00",
           "date": "2026-12-06",
           "time": "18:00"
+        },
+        {
+          "text": "27.2 | 18:00",
+          "date": "2027-02-27",
+          "time": "18:00"
+        },
+        {
+          "text": "28.2 | 14:00",
+          "date": "2027-02-28",
+          "time": "14:00"
+        },
+        {
+          "text": "28.2 | 18:00",
+          "date": "2027-02-28",
+          "time": "18:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:47:11.921316"
+      "scraped_at": "2026-11-29T12:30:46.696498"
     },
     {
       "title": "Edison!",
@@ -354,7 +344,7 @@
           "time": "14:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:41:05.428549"
+      "scraped_at": "2026-11-29T12:24:16.025070"
     },
     {
       "title": "Platée",
@@ -400,7 +390,7 @@
           "time": "17:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:51:32.526016"
+      "scraped_at": "2026-11-29T11:38:39.037272"
     },
     {
       "title": "Chlapec, který snil o stavu beztíže",
@@ -429,9 +419,14 @@
           "text": "29.12 | 18:30 | mimo předplatné",
           "date": "2026-12-29",
           "time": "18:30"
+        },
+        {
+          "text": "6.1 | 18:30 | mimo předplatné",
+          "date": "2027-01-06",
+          "time": "18:30"
         }
       ],
-      "scraped_at": "2026-11-22T12:04:26.700825"
+      "scraped_at": "2026-11-29T12:47:13.368124"
     },
     {
       "title": "Liliom",
@@ -467,6 +462,16 @@
           "time": "19:00"
         },
         {
+          "text": "7.5 | 19:00",
+          "date": "2027-05-07",
+          "time": "19:00"
+        },
+        {
+          "text": "14.5 | 19:00",
+          "date": "2027-05-14",
+          "time": "19:00"
+        },
+        {
           "text": "15.5 | 14:00",
           "date": "2027-05-15",
           "time": "14:00"
@@ -475,9 +480,14 @@
           "text": "15.5 | 19:00",
           "date": "2027-05-15",
           "time": "19:00"
+        },
+        {
+          "text": "22.5 | 19:00",
+          "date": "2027-05-22",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:48:43.997836"
+      "scraped_at": "2026-11-29T11:36:16.941973"
     },
     {
       "title": "Největší Básník",
@@ -506,9 +516,14 @@
           "text": "18.1 | 19:00 | studio | host - Ti, kdo s*rou do vlastního hnízda",
           "date": "2027-01-18",
           "time": "19:00"
+        },
+        {
+          "text": "9.2 | 19:00 | studio",
+          "date": "2027-02-09",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:59:01.671947"
+      "scraped_at": "2026-11-29T11:46:02.304113"
     },
     {
       "title": "Až opadá listí z dubu",
@@ -534,7 +549,7 @@
           "time": "10:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:20:08.122911"
+      "scraped_at": "2026-11-29T12:06:15.208838"
     },
     {
       "title": "Hudbajky aneb Skrytý život nástrojů",
@@ -555,7 +570,7 @@
           "time": "10:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:20:24.513784"
+      "scraped_at": "2026-11-29T12:06:25.108671"
     },
     {
       "title": "Louskáček",
@@ -570,21 +585,6 @@
       "is_critic_verified": false,
       "rating_confidence": "user_only",
       "dates": [
-        {
-          "text": "25.11 | 18:00 | Balet; 45 minut před přestavením bude probíhat lektorský úvod pro děti + o přestávce soutěž Malování Louskáčka",
-          "date": "2026-11-25",
-          "time": "18:00"
-        },
-        {
-          "text": "28.11 | 14:00 | Balet; 45 minut před přestavením bude probíhat lektorský úvod pro děti + o přestávce soutěž Malování Louskáčka",
-          "date": "2026-11-28",
-          "time": "14:00"
-        },
-        {
-          "text": "28.11 | 18:00 | Balet; 45 minut před přestavením bude probíhat lektorský úvod pro děti + o přestávce soutěž Malování Louskáčka",
-          "date": "2026-11-28",
-          "time": "18:00"
-        },
         {
           "text": "4.12 | 11:00 | Balet; Zadáno pro školy. Případná volná místa uvolňujeme do prodeje nejdříve měsíc před představením.",
           "date": "2026-12-04",
@@ -671,7 +671,7 @@
           "time": "18:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:42:58.206208"
+      "scraped_at": "2026-11-29T12:27:40.984585"
     },
     {
       "title": "Netopýr",
@@ -702,7 +702,7 @@
           "time": "17:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:44:55.680127"
+      "scraped_at": "2026-11-29T12:29:21.473215"
     },
     {
       "title": "Její pastorkyňa",
@@ -721,9 +721,14 @@
           "text": "31.1 | 19:00",
           "date": "2027-01-31",
           "time": "19:00"
+        },
+        {
+          "text": "1.2 | 19:00",
+          "date": "2027-02-01",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:48:16.327232"
+      "scraped_at": "2026-11-29T12:32:30.802929"
     },
     {
       "title": "Pépe",
@@ -744,7 +749,48 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:53:08.585131"
+      "scraped_at": "2026-11-29T12:36:51.839742"
+    },
+    {
+      "title": "Racek",
+      "theater_name": "HaDivadlo",
+      "city": "Brno",
+      "region": "Jihomoravský kraj",
+      "source_url": "https://www.i-divadlo.cz/divadlo/hadivadlo/racek",
+      "editorial_rating": null,
+      "user_rating": 90.0,
+      "cqi": 90.0,
+      "review_count": 1,
+      "is_critic_verified": false,
+      "rating_confidence": "user_only",
+      "dates": [
+        {
+          "text": "29.11 | 19:30 | Autorský úvod",
+          "date": "2026-11-29",
+          "time": "19:30"
+        },
+        {
+          "text": "30.11 | 17:30 | Beseda",
+          "date": "2026-11-30",
+          "time": "17:30"
+        },
+        {
+          "text": "14.12 | 19:30 | Úvod",
+          "date": "2026-12-14",
+          "time": "19:30"
+        },
+        {
+          "text": "10.1 | 17:30",
+          "date": "2027-01-10",
+          "time": "17:30"
+        },
+        {
+          "text": "12.1 | 19:00 | Zájezd; Autorský úvod; Beseda",
+          "date": "2027-01-12",
+          "time": "19:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T12:38:01.706518"
     },
     {
       "title": "Mojžíš a Faraon aneb Přechod Rudého moře",
@@ -770,7 +816,7 @@
           "time": "18:30"
         }
       ],
-      "scraped_at": "2026-11-22T12:01:42.929515"
+      "scraped_at": "2026-11-29T12:44:50.544081"
     },
     {
       "title": "Rusalka",
@@ -796,7 +842,7 @@
           "time": "18:30"
         }
       ],
-      "scraped_at": "2026-11-22T12:02:03.772684"
+      "scraped_at": "2026-11-29T12:45:12.890609"
     },
     {
       "title": "Turandot",
@@ -811,11 +857,6 @@
       "is_critic_verified": false,
       "rating_confidence": "user_only",
       "dates": [
-        {
-          "text": "25.11 | 18:30",
-          "date": "2026-11-25",
-          "time": "18:30"
-        },
         {
           "text": "30.12 | 18:30",
           "date": "2026-12-30",
@@ -832,48 +873,7 @@
           "time": "18:30"
         }
       ],
-      "scraped_at": "2026-11-22T12:02:07.810759"
-    },
-    {
-      "title": "Hrdina západu",
-      "theater_name": "Divadlo J. K. Tyla",
-      "city": "Plzeň",
-      "region": "Plzeňský kraj",
-      "source_url": "https://www.i-divadlo.cz/divadlo/divadlo-jktyla/hrdina-zapadu",
-      "editorial_rating": null,
-      "user_rating": 90.0,
-      "cqi": 90.0,
-      "review_count": 2,
-      "is_critic_verified": false,
-      "rating_confidence": "user_only",
-      "dates": [
-        {
-          "text": "5.12 | 19:00",
-          "date": "2026-12-05",
-          "time": "19:00"
-        },
-        {
-          "text": "30.12 | 19:00",
-          "date": "2026-12-30",
-          "time": "19:00"
-        },
-        {
-          "text": "15.1 | 19:00",
-          "date": "2027-01-15",
-          "time": "19:00"
-        },
-        {
-          "text": "28.1 | 19:00",
-          "date": "2027-01-28",
-          "time": "19:00"
-        },
-        {
-          "text": "25.2 | 19:00",
-          "date": "2027-02-25",
-          "time": "19:00"
-        }
-      ],
-      "scraped_at": "2026-11-22T12:07:32.955597"
+      "scraped_at": "2026-11-29T12:45:16.073092"
     },
     {
       "title": "Geiko",
@@ -904,7 +904,48 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:08:07.088146"
+      "scraped_at": "2026-11-29T12:48:32.961866"
+    },
+    {
+      "title": "Hrdina západu",
+      "theater_name": "Divadlo J. K. Tyla",
+      "city": "Plzeň",
+      "region": "Plzeňský kraj",
+      "source_url": "https://www.i-divadlo.cz/divadlo/divadlo-jktyla/hrdina-zapadu",
+      "editorial_rating": null,
+      "user_rating": 90.0,
+      "cqi": 90.0,
+      "review_count": 3,
+      "is_critic_verified": false,
+      "rating_confidence": "user_only",
+      "dates": [
+        {
+          "text": "5.12 | 19:00",
+          "date": "2026-12-05",
+          "time": "19:00"
+        },
+        {
+          "text": "30.12 | 19:00",
+          "date": "2026-12-30",
+          "time": "19:00"
+        },
+        {
+          "text": "15.1 | 19:00",
+          "date": "2027-01-15",
+          "time": "19:00"
+        },
+        {
+          "text": "28.1 | 19:00",
+          "date": "2027-01-28",
+          "time": "19:00"
+        },
+        {
+          "text": "25.2 | 19:00",
+          "date": "2027-02-25",
+          "time": "19:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T12:50:11.021103"
     },
     {
       "title": "Mladý Humble",
@@ -935,7 +976,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:26:57.287812"
+      "scraped_at": "2026-11-29T13:08:46.585263"
     },
     {
       "title": "Karkulka vrací úder",
@@ -961,7 +1002,7 @@
           "time": "15:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:31:58.876387"
+      "scraped_at": "2026-11-29T13:13:17.515938"
     },
     {
       "title": "Malý princ",
@@ -1017,7 +1058,7 @@
           "time": "21:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:33:52.099659"
+      "scraped_at": "2026-11-29T13:14:59.609560"
     },
     {
       "title": "Avant-Garde",
@@ -1041,9 +1082,19 @@
           "text": "30.4 | 19:00",
           "date": "2027-04-30",
           "time": "19:00"
+        },
+        {
+          "text": "2.5 | 14:00",
+          "date": "2027-05-02",
+          "time": "14:00"
+        },
+        {
+          "text": "2.5 | 19:00",
+          "date": "2027-05-02",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:48:19.539136"
+      "scraped_at": "2026-11-29T11:35:47.072515"
     },
     {
       "title": "Kinky Boots",
@@ -1104,7 +1155,7 @@
           "time": "18:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:59:17.194478"
+      "scraped_at": "2026-11-29T12:42:33.545719"
     },
     {
       "title": "Louskáček - Vánoční příběh",
@@ -1175,7 +1226,7 @@
           "time": "18:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:48:49.139549"
+      "scraped_at": "2026-11-29T11:36:20.890035"
     },
     {
       "title": "Louskáček - Vánoční příběh ve Státní opeře",
@@ -1261,7 +1312,7 @@
           "time": "18:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:48:52.088857"
+      "scraped_at": "2026-11-29T11:36:23.820633"
     },
     {
       "title": "Matka",
@@ -1276,16 +1327,6 @@
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "25.11 | 19:00 | divadlo Reduta | 30 minut před představením probíhá dramaturgický úvod",
-          "date": "2026-11-25",
-          "time": "19:00"
-        },
-        {
-          "text": "26.11 | 10:00 | divadlo Reduta | Na dopoledním představení vítáme dětské a školní kolektivy.",
-          "date": "2026-11-26",
-          "time": "10:00"
-        },
         {
           "text": "21.12 | 19:00 | divadlo Reduta | 30 minut před představením probíhá dramaturgický úvod",
           "date": "2026-12-21",
@@ -1322,7 +1363,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:41:29.361769"
+      "scraped_at": "2026-11-29T12:26:14.844651"
     },
     {
       "title": "Facka",
@@ -1333,15 +1374,10 @@
       "editorial_rating": 90.0,
       "user_rating": 79.0,
       "cqi": 86.7,
-      "review_count": 73,
+      "review_count": 76,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "23.11 | 19:30 | vyprodáno",
-          "date": "2026-11-23",
-          "time": "19:30"
-        },
         {
           "text": "9.12 | 19:00 | hrajeme v Děčíně / Městské divadlo",
           "date": "2026-12-09",
@@ -1353,7 +1389,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:53:14.133165"
+      "scraped_at": "2026-11-29T11:41:07.234366"
     },
     {
       "title": "Ti druzí",
@@ -1369,21 +1405,6 @@
       "rating_confidence": "user_only",
       "dates": [
         {
-          "text": "24.11 | 18:00",
-          "date": "2026-11-24",
-          "time": "18:00"
-        },
-        {
-          "text": "26.11 | 19:00",
-          "date": "2026-11-26",
-          "time": "19:00"
-        },
-        {
-          "text": "27.11 | 19:00",
-          "date": "2026-11-27",
-          "time": "19:00"
-        },
-        {
           "text": "27.12 | 18:00",
           "date": "2026-12-27",
           "time": "18:00"
@@ -1394,7 +1415,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:49:14.700480"
+      "scraped_at": "2026-11-29T12:33:21.766218"
     },
     {
       "title": "Nemohu uvěřit...",
@@ -1420,7 +1441,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:20:38.578300"
+      "scraped_at": "2026-11-29T13:02:51.224647"
     },
     {
       "title": "Rebecca",
@@ -1431,15 +1452,10 @@
       "editorial_rating": 86.0,
       "user_rating": 83.0,
       "cqi": 85.1,
-      "review_count": 45,
+      "review_count": 46,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "22.11 | 14:00",
-          "date": "2026-11-22",
-          "time": "14:00"
-        },
         {
           "text": "5.12 | 19:00 | K5",
           "date": "2026-12-05",
@@ -1501,7 +1517,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:05:38.581255"
+      "scraped_at": "2026-11-29T12:49:58.724945"
     },
     {
       "title": "L'Histoire de Manon",
@@ -1537,7 +1553,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:48:34.176560"
+      "scraped_at": "2026-11-29T11:36:06.136036"
     },
     {
       "title": "Czech Cabaret Show",
@@ -1598,7 +1614,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:33:56.654016"
+      "scraped_at": "2026-11-29T12:19:35.068447"
     },
     {
       "title": "Vlaštovka",
@@ -1609,7 +1625,7 @@
       "editorial_rating": 85.0,
       "user_rating": 85.0,
       "cqi": 85.0,
-      "review_count": 124,
+      "review_count": 125,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
@@ -1619,17 +1635,17 @@
           "time": "19:30"
         },
         {
-          "text": "1.12 | 19:30 | Malá scéna, Na Perštýně 6, Praha 1 | VYPRODÁNO",
+          "text": "1.12 | 19:30 | Malá scéna, Na Perštýně 6, Praha 1",
           "date": "2026-12-01",
           "time": "19:30"
         },
         {
-          "text": "7.12 | 19:30 | Malá scéna, Na Perštýně 6, Praha 1 | VYPRODÁNO",
+          "text": "7.12 | 19:30 | Malá scéna, Na Perštýně 6, Praha 1",
           "date": "2026-12-07",
           "time": "19:30"
         },
         {
-          "text": "14.12 | 19:30 | Malá scéna, Na Perštýně 6, Praha 1 | VYPRODÁNO",
+          "text": "14.12 | 19:30 | Malá scéna, Na Perštýně 6, Praha 1",
           "date": "2026-12-14",
           "time": "19:30"
         },
@@ -1709,7 +1725,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:38:17.023832"
+      "scraped_at": "2026-11-29T12:20:12.571591"
     },
     {
       "title": "Rusalka",
@@ -1740,7 +1756,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:45:09.440648"
+      "scraped_at": "2026-11-29T12:29:29.809748"
     },
     {
       "title": "Tosca",
@@ -1756,17 +1772,12 @@
       "rating_confidence": "user_only",
       "dates": [
         {
-          "text": "28.11 | 16:00 | Velký sál | Skupina ZO; KMD Arter - 50 %; English Friendly",
-          "date": "2026-11-28",
-          "time": "16:00"
-        },
-        {
           "text": "27.12 | 16:00 | Velký sál | Skupina YO; Senioři - 30 %; English Friendly",
           "date": "2026-12-27",
           "time": "16:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:28:39.145272"
+      "scraped_at": "2026-11-29T13:10:24.832515"
     },
     {
       "title": "Cyrano z Bergeracu",
@@ -1781,16 +1792,6 @@
       "is_critic_verified": false,
       "rating_confidence": "user_only",
       "dates": [
-        {
-          "text": "23.11 | 19:30",
-          "date": "2026-11-23",
-          "time": "19:30"
-        },
-        {
-          "text": "24.11 | 19:30",
-          "date": "2026-11-24",
-          "time": "19:30"
-        },
         {
           "text": "11.12 | 19:30",
           "date": "2026-12-11",
@@ -1827,7 +1828,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T12:30:53.623801"
+      "scraped_at": "2026-11-29T13:12:22.309421"
     },
     {
       "title": "Doktorka z domu Trubačů",
@@ -1836,17 +1837,12 @@
       "region": "Praha",
       "source_url": "https://www.i-divadlo.cz/divadlo/mestska-divadla-prazska/doktorka-z-domu-trubacu",
       "editorial_rating": 84.0,
-      "user_rating": 87.0,
-      "cqi": 84.9,
-      "review_count": 32,
+      "user_rating": 86.0,
+      "cqi": 84.6,
+      "review_count": 34,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "26.11 | 19:00 | + PROHLÍDKA ZÁKULISÍ",
-          "date": "2026-11-26",
-          "time": "19:00"
-        },
         {
           "text": "9.12 | 19:00",
           "date": "2026-12-09",
@@ -1876,9 +1872,24 @@
           "text": "16.1 | 19:00",
           "date": "2027-01-16",
           "time": "19:00"
+        },
+        {
+          "text": "1.2 | 19:00",
+          "date": "2027-02-01",
+          "time": "19:00"
+        },
+        {
+          "text": "9.2 | 19:00",
+          "date": "2027-02-09",
+          "time": "19:00"
+        },
+        {
+          "text": "17.2 | 19:00 | + PROHLÍDKA ZÁKULISÍ",
+          "date": "2027-02-17",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:12:53.171601"
+      "scraped_at": "2026-11-29T11:59:01.557354"
     },
     {
       "title": "Vincenc",
@@ -1893,16 +1904,6 @@
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "24.11 | 19:30 | Klubovna (v Jindřišské)",
-          "date": "2026-11-24",
-          "time": "19:30"
-        },
-        {
-          "text": "25.11 | 19:30 | Klubovna (v Jindřišské)",
-          "date": "2026-11-25",
-          "time": "19:30"
-        },
         {
           "text": "26.1 | 19:30 | Klubovna (v Jindřišské)",
           "date": "2027-01-26",
@@ -1924,38 +1925,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:18:16.613856"
-    },
-    {
-      "title": "Jak se stát jiným",
-      "theater_name": "Městská divadla pražská",
-      "city": "Praha",
-      "region": "Praha",
-      "source_url": "https://www.i-divadlo.cz/divadlo/mestska-divadla-prazska/jak-se-stat-jinym",
-      "editorial_rating": 83.0,
-      "user_rating": 87.0,
-      "cqi": 84.2,
-      "review_count": 53,
-      "is_critic_verified": true,
-      "rating_confidence": "full",
-      "dates": [
-        {
-          "text": "23.11 | 19:30 | + LEKTORSKÝ ÚVOD; ANGLICKÉ TITULKY",
-          "date": "2026-11-23",
-          "time": "19:30"
-        },
-        {
-          "text": "18.12 | 19:30 | + LEKTORSKÝ ÚVOD; ANGLICKÉ TITULKY",
-          "date": "2026-12-18",
-          "time": "19:30"
-        },
-        {
-          "text": "19.1 | 19:30 | + LEKTORSKÝ ÚVOD; ANGLICKÉ TITULKY",
-          "date": "2027-01-19",
-          "time": "19:30"
-        }
-      ],
-      "scraped_at": "2026-11-22T11:13:59.627565"
+      "scraped_at": "2026-11-29T12:03:57.546883"
     },
     {
       "title": "Vivaldianno The Show",
@@ -2036,7 +2006,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:33:50.886769"
+      "scraped_at": "2026-11-29T12:19:31.217736"
     },
     {
       "title": "Splašené nůžky",
@@ -2060,9 +2030,55 @@
           "text": "17.12 | 19:00",
           "date": "2026-12-17",
           "time": "19:00"
+        },
+        {
+          "text": "6.1 | 19:00",
+          "date": "2027-01-06",
+          "time": "19:00"
+        },
+        {
+          "text": "13.1 | 19:00",
+          "date": "2027-01-13",
+          "time": "19:00"
+        },
+        {
+          "text": "27.1 | 19:00",
+          "date": "2027-01-27",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:35:49.184676"
+      "scraped_at": "2026-11-29T13:16:57.073396"
+    },
+    {
+      "title": "Jak se stát jiným",
+      "theater_name": "Městská divadla pražská",
+      "city": "Praha",
+      "region": "Praha",
+      "source_url": "https://www.i-divadlo.cz/divadlo/mestska-divadla-prazska/jak-se-stat-jinym",
+      "editorial_rating": 83.0,
+      "user_rating": 86.0,
+      "cqi": 83.9,
+      "review_count": 56,
+      "is_critic_verified": true,
+      "rating_confidence": "full",
+      "dates": [
+        {
+          "text": "18.12 | 19:30 | + LEKTORSKÝ ÚVOD; ANGLICKÉ TITULKY",
+          "date": "2026-12-18",
+          "time": "19:30"
+        },
+        {
+          "text": "19.1 | 19:30 | + LEKTORSKÝ ÚVOD; ANGLICKÉ TITULKY",
+          "date": "2027-01-19",
+          "time": "19:30"
+        },
+        {
+          "text": "27.2 | 19:30 | + LEKTORSKÝ ÚVOD; ANGLICKÉ TITULKY",
+          "date": "2027-02-27",
+          "time": "19:30"
+        }
+      ],
+      "scraped_at": "2026-11-29T11:59:55.852768"
     },
     {
       "title": "Elegance molekuly",
@@ -2083,7 +2099,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T10:53:47.961685"
+      "scraped_at": "2026-11-29T11:41:00.826722"
     },
     {
       "title": "Země mezi mantinely",
@@ -2098,11 +2114,6 @@
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "22.11 | 17:00",
-          "date": "2026-11-22",
-          "time": "17:00"
-        },
         {
           "text": "18.1 | 19:30",
           "date": "2027-01-18",
@@ -2124,7 +2135,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:19:01.333911"
+      "scraped_at": "2026-11-29T12:06:10.638352"
     },
     {
       "title": "Hotel Strindberg",
@@ -2160,7 +2171,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:40:10.624361"
+      "scraped_at": "2026-11-29T12:25:05.100798"
     },
     {
       "title": "Hana",
@@ -2179,9 +2190,14 @@
           "text": "21.1 | 10:00 | Hlavní scéna | Drama; Literární adaptace; 15+; Dopolední představení; Volné sezení",
           "date": "2027-01-21",
           "time": "10:00"
+        },
+        {
+          "text": "13.5 | 19:00 | Švandovo divadlo| velký sál",
+          "date": "2027-05-13",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:20:24.910544"
+      "scraped_at": "2026-11-29T13:02:39.919267"
     },
     {
       "title": "Šeherezáda",
@@ -2227,7 +2243,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:49:05.993863"
+      "scraped_at": "2026-11-29T11:36:35.219544"
     },
     {
       "title": "Coco Chanel",
@@ -2283,7 +2299,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:42:30.584494"
+      "scraped_at": "2026-11-29T12:27:16.573698"
     },
     {
       "title": "Aida",
@@ -2319,7 +2335,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:43:31.518106"
+      "scraped_at": "2026-11-29T12:28:10.100158"
     },
     {
       "title": "Transport: Bod zlomu",
@@ -2340,7 +2356,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:12:07.143421"
+      "scraped_at": "2026-11-29T12:54:56.111499"
     },
     {
       "title": "Pořád jsem to já",
@@ -2361,7 +2377,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:31:18.427135"
+      "scraped_at": "2026-11-29T13:12:39.598469"
     },
     {
       "title": "GaGa",
@@ -2377,11 +2393,6 @@
       "rating_confidence": "user_only",
       "dates": [
         {
-          "text": "25.11 | 10:00 | Školní",
-          "date": "2026-11-25",
-          "time": "10:00"
-        },
-        {
           "text": "30.12 | 10:00",
           "date": "2026-12-30",
           "time": "10:00"
@@ -2392,7 +2403,7 @@
           "time": "10:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:31:40.271941"
+      "scraped_at": "2026-11-29T13:13:02.586578"
     },
     {
       "title": "Dobrý proti severáku",
@@ -2413,7 +2424,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:36:02.475403"
+      "scraped_at": "2026-11-29T13:17:10.020677"
     },
     {
       "title": "Popelka nazaretská",
@@ -2464,7 +2475,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:17:36.038472"
+      "scraped_at": "2026-11-29T12:03:06.796104"
     },
     {
       "title": "Vlastenci",
@@ -2495,43 +2506,7 @@
           "time": "17:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:40:41.542881"
-    },
-    {
-      "title": "Kytice",
-      "theater_name": "Východočeské divadlo",
-      "city": "Pardubice",
-      "region": "Pardubický kraj",
-      "source_url": "https://www.i-divadlo.cz/divadlo/vychodoceske-divadlo/kytice",
-      "editorial_rating": 80.0,
-      "user_rating": 87.0,
-      "cqi": 82.1,
-      "review_count": 6,
-      "is_critic_verified": true,
-      "rating_confidence": "full",
-      "dates": [
-        {
-          "text": "28.11 | 18:00 | T",
-          "date": "2026-11-28",
-          "time": "18:00"
-        },
-        {
-          "text": "17.12 | 18:00 | N",
-          "date": "2026-12-17",
-          "time": "18:00"
-        },
-        {
-          "text": "18.12 | 10:00 | ŠK",
-          "date": "2026-12-18",
-          "time": "10:00"
-        },
-        {
-          "text": "15.1 | 19:00 | F 2026",
-          "date": "2027-01-15",
-          "time": "19:00"
-        }
-      ],
-      "scraped_at": "2026-11-22T12:24:10.144907"
+      "scraped_at": "2026-11-29T12:25:36.915462"
     },
     {
       "title": "La traviata",
@@ -2600,9 +2575,19 @@
           "text": "12.3 | 19:00 | Anglické titulky",
           "date": "2027-03-12",
           "time": "19:00"
+        },
+        {
+          "text": "11.5 | 19:00 | Anglické titulky",
+          "date": "2027-05-11",
+          "time": "19:00"
+        },
+        {
+          "text": "21.5 | 19:00 | Anglické titulky",
+          "date": "2027-05-21",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:50:26.937386"
+      "scraped_at": "2026-11-29T11:33:08.859570"
     },
     {
       "title": "Tajemství",
@@ -2638,7 +2623,7 @@
           "time": "18:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:51:49.647818"
+      "scraped_at": "2026-11-29T11:38:56.654024"
     },
     {
       "title": "Já, Feuerbach",
@@ -2659,7 +2644,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:16:23.059552"
+      "scraped_at": "2026-11-29T12:01:18.104770"
     },
     {
       "title": "Sen čarovné noci",
@@ -2710,28 +2695,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:40:35.432211"
-    },
-    {
-      "title": "Soudný den",
-      "theater_name": "Komorní scéna Aréna",
-      "city": "Ostrava",
-      "region": "Moravskoslezský kraj",
-      "source_url": "https://www.i-divadlo.cz/divadlo/komorni-scena-arena/soudny-den",
-      "editorial_rating": null,
-      "user_rating": 82.0,
-      "cqi": 82.0,
-      "review_count": 5,
-      "is_critic_verified": false,
-      "rating_confidence": "user_only",
-      "dates": [
-        {
-          "text": "27.11 | 10:30 | OST-RA-VAR",
-          "date": "2026-11-27",
-          "time": "10:30"
-        }
-      ],
-      "scraped_at": "2026-11-22T12:04:53.197487"
+      "scraped_at": "2026-11-29T12:25:26.714960"
     },
     {
       "title": "Andělé mezi námi",
@@ -2752,7 +2716,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:25:54.510937"
+      "scraped_at": "2026-11-29T13:07:44.321788"
     },
     {
       "title": "Tramvaj do stanice Touha",
@@ -2783,7 +2747,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:01:23.384565"
+      "scraped_at": "2026-11-29T11:48:25.175660"
     },
     {
       "title": "Neviditelný",
@@ -2804,7 +2768,7 @@
           "time": "17:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:13:11.119875"
+      "scraped_at": "2026-11-29T11:59:24.806744"
     },
     {
       "title": "Dynastie (Lehman Brothers)",
@@ -2830,7 +2794,7 @@
           "time": "17:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:50:43.002481"
+      "scraped_at": "2026-11-29T12:34:44.174528"
     },
     {
       "title": "PRIMA FACIE / Na první pohled",
@@ -2854,9 +2818,14 @@
           "text": "22.1 | 19:00",
           "date": "2027-01-22",
           "time": "19:00"
+        },
+        {
+          "text": "3.2 | 19:00",
+          "date": "2027-02-03",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:58:53.046109"
+      "scraped_at": "2026-11-29T11:45:47.381490"
     },
     {
       "title": "Jonáš a tingl-tangl",
@@ -2867,15 +2836,10 @@
       "editorial_rating": 80.0,
       "user_rating": 84.0,
       "cqi": 81.2,
-      "review_count": 13,
+      "review_count": 14,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "23.11 | 19:00 | Muzikál",
-          "date": "2026-11-23",
-          "time": "19:00"
-        },
         {
           "text": "12.12 | 19:00 | Muzikál",
           "date": "2026-12-12",
@@ -2897,7 +2861,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:58:36.898437"
+      "scraped_at": "2026-11-29T12:43:39.468188"
     },
     {
       "title": "O myších a lidech",
@@ -2912,11 +2876,6 @@
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "26.11 | 19:00 | Hlavní scéna | Drama",
-          "date": "2026-11-26",
-          "time": "19:00"
-        },
         {
           "text": "4.12 | 17:30 | Hlavní scéna | Senioři 1; Drama; Autobusová linka; Pro předplatitele autobusová linka zdarma",
           "date": "2026-12-04",
@@ -2953,7 +2912,38 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:20:06.759678"
+      "scraped_at": "2026-11-29T13:02:17.731032"
+    },
+    {
+      "title": "Kytice",
+      "theater_name": "Východočeské divadlo",
+      "city": "Pardubice",
+      "region": "Pardubický kraj",
+      "source_url": "https://www.i-divadlo.cz/divadlo/vychodoceske-divadlo/kytice",
+      "editorial_rating": 80.0,
+      "user_rating": 84.0,
+      "cqi": 81.2,
+      "review_count": 7,
+      "is_critic_verified": true,
+      "rating_confidence": "full",
+      "dates": [
+        {
+          "text": "17.12 | 18:00 | N",
+          "date": "2026-12-17",
+          "time": "18:00"
+        },
+        {
+          "text": "18.12 | 10:00 | ŠK",
+          "date": "2026-12-18",
+          "time": "10:00"
+        },
+        {
+          "text": "15.1 | 19:00 | F 2026",
+          "date": "2027-01-15",
+          "time": "19:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T13:06:24.363370"
     },
     {
       "title": "Romeo a Julie",
@@ -3004,9 +2994,19 @@
           "time": "19:00"
         },
         {
+          "text": "10.2 | 19:00",
+          "date": "2027-02-10",
+          "time": "19:00"
+        },
+        {
           "text": "11.2 | 11:00 | Pro školy; vyprodáno",
           "date": "2027-02-11",
           "time": "11:00"
+        },
+        {
+          "text": "17.2 | 19:00",
+          "date": "2027-02-17",
+          "time": "19:00"
         },
         {
           "text": "11.3 | 11:00 | Pro školy; vyprodáno",
@@ -3029,7 +3029,7 @@
           "time": "11:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:58:10.132729"
+      "scraped_at": "2026-11-29T11:45:06.304980"
     },
     {
       "title": "Vražda krále Gonzaga",
@@ -3045,17 +3045,12 @@
       "rating_confidence": "full",
       "dates": [
         {
-          "text": "23.11 | 11:00 | dopolední představení",
-          "date": "2026-11-23",
-          "time": "11:00"
-        },
-        {
           "text": "19.1 | 19:00 | hrajeme v Písku / Divadlo Fráni Šrámka",
           "date": "2027-01-19",
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:53:08.494420"
+      "scraped_at": "2026-11-29T11:41:59.316198"
     },
     {
       "title": "Kytice",
@@ -3066,7 +3061,7 @@
       "editorial_rating": 80.0,
       "user_rating": 83.0,
       "cqi": 80.9,
-      "review_count": 341,
+      "review_count": 342,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
@@ -3149,9 +3144,19 @@
           "text": "5.4 | 19:00 | Anglické titulky; Titulkovací brýle; Pro celou rodinu",
           "date": "2027-04-05",
           "time": "19:00"
+        },
+        {
+          "text": "11.5 | 19:00 | Anglické titulky; Titulkovací brýle; Pro celou rodinu",
+          "date": "2027-05-11",
+          "time": "19:00"
+        },
+        {
+          "text": "31.5 | 19:00 | Anglické titulky; Titulkovací brýle; Pro celou rodinu",
+          "date": "2027-05-31",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:46:07.477656"
+      "scraped_at": "2026-11-29T11:33:54.877506"
     },
     {
       "title": "Pohádky ovčí babičky",
@@ -3172,7 +3177,7 @@
           "time": "15:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:11:39.293717"
+      "scraped_at": "2026-11-29T12:54:28.681666"
     },
     {
       "title": "Fifty",
@@ -3203,7 +3208,38 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T10:53:54.898644"
+      "scraped_at": "2026-11-29T11:40:35.789261"
+    },
+    {
+      "title": "Heda Gablerová - naostro",
+      "theater_name": "Činoherní klub",
+      "city": "Praha",
+      "region": "Praha",
+      "source_url": "https://www.i-divadlo.cz/divadlo/cinoherni-klub/heda-gablerova-naostro",
+      "editorial_rating": 83.0,
+      "user_rating": 75.0,
+      "cqi": 80.6,
+      "review_count": 63,
+      "is_critic_verified": true,
+      "rating_confidence": "full",
+      "dates": [
+        {
+          "text": "30.11 | 19:30",
+          "date": "2026-11-30",
+          "time": "19:30"
+        },
+        {
+          "text": "4.12 | 19:30",
+          "date": "2026-12-04",
+          "time": "19:30"
+        },
+        {
+          "text": "13.1 | 19:30",
+          "date": "2027-01-13",
+          "time": "19:30"
+        }
+      ],
+      "scraped_at": "2026-11-29T11:46:46.004007"
     },
     {
       "title": "Kráska z Leenane",
@@ -3218,11 +3254,6 @@
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "26.11 | 19:30 | Klubovna (v Jindřišské)",
-          "date": "2026-11-26",
-          "time": "19:30"
-        },
         {
           "text": "4.12 | 19:30 | Klubovna (v Jindřišské)",
           "date": "2026-12-04",
@@ -3254,7 +3285,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:16:49.354267"
+      "scraped_at": "2026-11-29T12:02:24.216792"
     },
     {
       "title": "Sběratel",
@@ -3295,7 +3326,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:17:56.096308"
+      "scraped_at": "2026-11-29T12:03:39.061925"
     },
     {
       "title": "Zářivá verbež",
@@ -3326,12 +3357,17 @@
           "time": "00:00"
         },
         {
+          "text": "26.1 | 20:00 | Východočeské divadlo Pardubice| Městské divadlo",
+          "date": "2027-01-26",
+          "time": "20:00"
+        },
+        {
           "text": "20.2 | 17:00 | divadlo Reduta",
           "date": "2027-02-20",
           "time": "17:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:41:50.451072"
+      "scraped_at": "2026-11-29T12:26:38.476935"
     },
     {
       "title": "Interview",
@@ -3347,22 +3383,22 @@
       "rating_confidence": "full",
       "dates": [
         {
-          "text": "1.12 | 19:00 | Muzikál",
+          "text": "1.12 | 19:00 | Pouze 6 představení do derniéry.; Muzikál",
           "date": "2026-12-01",
           "time": "19:00"
         },
         {
-          "text": "17.1 | 16:00 | Muzikál",
+          "text": "17.1 | 16:00 | Pouze 5 představení do derniéry.; Muzikál",
           "date": "2027-01-17",
           "time": "16:00"
         },
         {
-          "text": "4.2 | 19:00 | Muzikál",
+          "text": "4.2 | 19:00 | Pouze 4 představení do derniéry.; Muzikál",
           "date": "2027-02-04",
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:00:23.792860"
+      "scraped_at": "2026-11-29T12:43:36.320132"
     },
     {
       "title": "Obraz",
@@ -3378,17 +3414,12 @@
       "rating_confidence": "full",
       "dates": [
         {
-          "text": "24.11 | 11:00 | S",
-          "date": "2026-11-24",
-          "time": "11:00"
-        },
-        {
-          "text": "24.11 | 18:30 | mimo předplatné",
-          "date": "2026-11-24",
+          "text": "7.1 | 18:30 | V",
+          "date": "2027-01-07",
           "time": "18:30"
         }
       ],
-      "scraped_at": "2026-11-22T12:04:11.343411"
+      "scraped_at": "2026-11-29T12:47:46.050049"
     },
     {
       "title": "Kytice",
@@ -3414,94 +3445,7 @@
           "time": "14:30"
         }
       ],
-      "scraped_at": "2026-11-22T12:19:57.954641"
-    },
-    {
-      "title": "Heda Gablerová - naostro",
-      "theater_name": "Činoherní klub",
-      "city": "Praha",
-      "region": "Praha",
-      "source_url": "https://www.i-divadlo.cz/divadlo/cinoherni-klub/heda-gablerova-naostro",
-      "editorial_rating": 83.0,
-      "user_rating": 74.0,
-      "cqi": 80.3,
-      "review_count": 62,
-      "is_critic_verified": true,
-      "rating_confidence": "full",
-      "dates": [
-        {
-          "text": "24.11 | 19:00 | Městské divadlo Mladá Boleslav| velká scéna | Abonentní skupina S; tragikomedie",
-          "date": "2026-11-24",
-          "time": "19:00"
-        },
-        {
-          "text": "24.11 | 19:30 | zájezd Mladá Boleslav",
-          "date": "2026-11-24",
-          "time": "19:30"
-        },
-        {
-          "text": "30.11 | 19:30",
-          "date": "2026-11-30",
-          "time": "19:30"
-        },
-        {
-          "text": "4.12 | 19:30",
-          "date": "2026-12-04",
-          "time": "19:30"
-        },
-        {
-          "text": "13.1 | 19:30",
-          "date": "2027-01-13",
-          "time": "19:30"
-        }
-      ],
-      "scraped_at": "2026-11-22T10:59:51.372617"
-    },
-    {
-      "title": "Politika správcovny",
-      "theater_name": "Spolek Kašpar",
-      "city": "Praha",
-      "region": "Praha",
-      "source_url": "https://www.i-divadlo.cz/divadlo/divadelni-spolek-kaspar/politika-spravcovny",
-      "editorial_rating": 80.0,
-      "user_rating": 81.0,
-      "cqi": 80.3,
-      "review_count": 33,
-      "is_critic_verified": true,
-      "rating_confidence": "full",
-      "dates": [
-        {
-          "text": "28.11 | 17:00 | Klubovna (v Jindřišské)",
-          "date": "2026-11-28",
-          "time": "17:00"
-        },
-        {
-          "text": "29.11 | 19:30 | Klubovna (v Jindřišské)",
-          "date": "2026-11-29",
-          "time": "19:30"
-        },
-        {
-          "text": "30.1 | 19:30 | Klubovna (v Jindřišské)",
-          "date": "2027-01-30",
-          "time": "19:30"
-        },
-        {
-          "text": "31.1 | 17:00 | Klubovna (v Jindřišské)",
-          "date": "2027-01-31",
-          "time": "17:00"
-        },
-        {
-          "text": "2.2 | 19:30 | Klubovna (v Jindřišské)",
-          "date": "2027-02-02",
-          "time": "19:30"
-        },
-        {
-          "text": "28.2 | 19:30 | Klubovna (v Jindřišské)",
-          "date": "2027-02-28",
-          "time": "19:30"
-        }
-      ],
-      "scraped_at": "2026-11-22T11:17:29.940582"
+      "scraped_at": "2026-11-29T13:02:09.693490"
     },
     {
       "title": "Všechny báječný věci",
@@ -3512,7 +3456,7 @@
       "editorial_rating": 80.0,
       "user_rating": 81.0,
       "cqi": 80.3,
-      "review_count": 46,
+      "review_count": 47,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
@@ -3547,7 +3491,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:30:24.662370"
+      "scraped_at": "2026-11-29T12:16:18.713970"
     },
     {
       "title": "Moc bezmocných",
@@ -3558,7 +3502,7 @@
       "editorial_rating": null,
       "user_rating": 80.0,
       "cqi": 80.0,
-      "review_count": 3,
+      "review_count": 4,
       "is_critic_verified": false,
       "rating_confidence": "user_only",
       "dates": [
@@ -3591,9 +3535,45 @@
           "text": "22.3 | 19:30 | Pražská křižovatka - kostel sv. Anny | Premiérový titul; Činohra s anglickými titulky",
           "date": "2027-03-22",
           "time": "19:30"
+        },
+        {
+          "text": "26.5 | 20:00 | Pražská křižovatka - kostel sv. Anny | Premiérový titul; Činohra s anglickými titulky",
+          "date": "2027-05-26",
+          "time": "20:00"
+        },
+        {
+          "text": "27.5 | 11:00 | Pražská křižovatka - kostel sv. Anny | Premiérový titul; Činohra s anglickými titulky",
+          "date": "2027-05-27",
+          "time": "11:00"
+        },
+        {
+          "text": "27.5 | 20:00 | Pražská křižovatka - kostel sv. Anny | Premiérový titul; Činohra s anglickými titulky",
+          "date": "2027-05-27",
+          "time": "20:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:48:15.878968"
+      "scraped_at": "2026-11-29T11:35:42.220958"
+    },
+    {
+      "title": "Who Cares?",
+      "theater_name": "Národní divadlo",
+      "city": "Praha",
+      "region": "Praha",
+      "source_url": "https://www.i-divadlo.cz/divadlo/narodni-divadlo/who-cares",
+      "editorial_rating": 80.0,
+      "user_rating": 80.0,
+      "cqi": 80.0,
+      "review_count": 7,
+      "is_critic_verified": true,
+      "rating_confidence": "full",
+      "dates": [
+        {
+          "text": "25.6 | 19:00 | Premiérový titul",
+          "date": "2027-06-25",
+          "time": "19:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T11:36:45.108875"
     },
     {
       "title": "Bohéma",
@@ -3664,7 +3644,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:49:29.346475"
+      "scraped_at": "2026-11-29T11:36:56.733343"
     },
     {
       "title": "Jeníček a Mařenka",
@@ -3705,7 +3685,7 @@
           "time": "17:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:50:04.878188"
+      "scraped_at": "2026-11-29T11:37:30.861616"
     },
     {
       "title": "Lazebník sevillský",
@@ -3736,7 +3716,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:50:35.448574"
+      "scraped_at": "2026-11-29T11:37:53.035609"
     },
     {
       "title": "Libuše",
@@ -3757,7 +3737,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:50:42.773617"
+      "scraped_at": "2026-11-29T11:38:00.077060"
     },
     {
       "title": "Játra",
@@ -3768,7 +3748,7 @@
       "editorial_rating": 80.0,
       "user_rating": 80.0,
       "cqi": 80.0,
-      "review_count": 24,
+      "review_count": 25,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
@@ -3783,7 +3763,7 @@
           "time": "20:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:53:58.915164"
+      "scraped_at": "2026-11-29T11:41:11.136074"
     },
     {
       "title": "Vrahova hygiena",
@@ -3804,7 +3784,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T10:54:42.042094"
+      "scraped_at": "2026-11-29T11:41:54.553784"
     },
     {
       "title": "Shirley Valentine",
@@ -3815,15 +3795,10 @@
       "editorial_rating": 80.0,
       "user_rating": 80.0,
       "cqi": 80.0,
-      "review_count": 292,
+      "review_count": 294,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "22.11 | 17:00",
-          "date": "2026-11-22",
-          "time": "17:00"
-        },
         {
           "text": "22.12 | 19:00",
           "date": "2026-12-22",
@@ -3845,6 +3820,11 @@
           "time": "19:00"
         },
         {
+          "text": "10.2 | 19:00 | + PROHLÍDKA ZÁKULISÍ",
+          "date": "2027-02-10",
+          "time": "19:00"
+        },
+        {
           "text": "13.7 | 19:00",
           "date": "2027-07-13",
           "time": "19:00"
@@ -3860,33 +3840,7 @@
           "time": "20:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:10:56.415352"
-    },
-    {
-      "title": "Leoš Janáček – Černý anděl, bílý čert",
-      "theater_name": "Hudební divadlo Karlín",
-      "city": "Praha",
-      "region": "Praha",
-      "source_url": "https://www.i-divadlo.cz/divadlo/hudebni-divadlo-karlin/leos-janacek-cerny-andel-bily-cert",
-      "editorial_rating": null,
-      "user_rating": 80.0,
-      "cqi": 80.0,
-      "review_count": 1,
-      "is_critic_verified": false,
-      "rating_confidence": "user_only",
-      "dates": [
-        {
-          "text": "9.12 | 09:00",
-          "date": "2026-12-09",
-          "time": "09:00"
-        },
-        {
-          "text": "9.12 | 11:00",
-          "date": "2026-12-09",
-          "time": "11:00"
-        }
-      ],
-      "scraped_at": "2026-11-22T11:32:08.528118"
+      "scraped_at": "2026-11-29T11:58:28.475146"
     },
     {
       "title": "Třináctá láska",
@@ -3932,7 +3886,99 @@
           "time": "11:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:32:24.493456"
+      "scraped_at": "2026-11-29T12:16:51.653693"
+    },
+    {
+      "title": "Leoš Janáček – Černý anděl, bílý čert",
+      "theater_name": "Hudební divadlo Karlín",
+      "city": "Praha",
+      "region": "Praha",
+      "source_url": "https://www.i-divadlo.cz/divadlo/hudebni-divadlo-karlin/leos-janacek-cerny-andel-bily-cert",
+      "editorial_rating": null,
+      "user_rating": 80.0,
+      "cqi": 80.0,
+      "review_count": 1,
+      "is_critic_verified": false,
+      "rating_confidence": "user_only",
+      "dates": [
+        {
+          "text": "9.12 | 09:00",
+          "date": "2026-12-09",
+          "time": "09:00"
+        },
+        {
+          "text": "9.12 | 11:00",
+          "date": "2026-12-09",
+          "time": "11:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T12:17:47.708140"
+    },
+    {
+      "title": "Otec v šestinedělí",
+      "theater_name": "Divadlo Hybernia",
+      "city": "Praha",
+      "region": "Praha",
+      "source_url": "https://www.i-divadlo.cz/divadlo/divadlo-hybernia/otec-v-sestinedeli",
+      "editorial_rating": null,
+      "user_rating": 80.0,
+      "cqi": 80.0,
+      "review_count": 33,
+      "is_critic_verified": false,
+      "rating_confidence": "user_only",
+      "dates": [
+        {
+          "text": "15.12 | 19:00 | Anglické titulky; Hudební komedie; NOMINACE THALIE; one-man show",
+          "date": "2026-12-15",
+          "time": "19:00"
+        },
+        {
+          "text": "12.1 | 19:00 | Anglické titulky; Hudební komedie; NOMINACE THALIE; one-man show",
+          "date": "2027-01-12",
+          "time": "19:00"
+        },
+        {
+          "text": "2.2 | 19:00 | Anglické titulky; Hudební komedie; NOMINACE THALIE; one-man show",
+          "date": "2027-02-02",
+          "time": "19:00"
+        },
+        {
+          "text": "28.2 | 19:00 | Anglické titulky; Hudební komedie; NOMINACE THALIE; one-man show",
+          "date": "2027-02-28",
+          "time": "19:00"
+        },
+        {
+          "text": "16.3 | 19:00 | Anglické titulky; Hudební komedie; NOMINACE THALIE; one-man show",
+          "date": "2027-03-16",
+          "time": "19:00"
+        },
+        {
+          "text": "1.4 | 19:00 | Anglické titulky; Hudební komedie; NOMINACE THALIE; one-man show",
+          "date": "2027-04-01",
+          "time": "19:00"
+        },
+        {
+          "text": "18.4 | 19:00 | Anglické titulky; Hudební komedie; NOMINACE THALIE; one-man show",
+          "date": "2027-04-18",
+          "time": "19:00"
+        },
+        {
+          "text": "14.5 | 19:00 | Anglické titulky; Hudební komedie; NOMINACE THALIE; one-man show",
+          "date": "2027-05-14",
+          "time": "19:00"
+        },
+        {
+          "text": "25.5 | 19:00 | Anglické titulky; Hudební komedie; NOMINACE THALIE; one-man show",
+          "date": "2027-05-25",
+          "time": "19:00"
+        },
+        {
+          "text": "20.6 | 18:00 | Anglické titulky; Hudební komedie; NOMINACE THALIE; one-man show",
+          "date": "2027-06-20",
+          "time": "18:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T12:19:18.322672"
     },
     {
       "title": "Sluha dvou pánů",
@@ -3947,21 +3993,6 @@
       "is_critic_verified": false,
       "rating_confidence": "user_only",
       "dates": [
-        {
-          "text": "22.11 | 14:00",
-          "date": "2026-11-22",
-          "time": "14:00"
-        },
-        {
-          "text": "23.11 | 19:00",
-          "date": "2026-11-23",
-          "time": "19:00"
-        },
-        {
-          "text": "24.11 | 19:00",
-          "date": "2026-11-24",
-          "time": "19:00"
-        },
         {
           "text": "6.12 | 19:00",
           "date": "2026-12-06",
@@ -4003,7 +4034,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:39:05.564628"
+      "scraped_at": "2026-11-29T12:25:31.177860"
     },
     {
       "title": "changes",
@@ -4039,7 +4070,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:41:00.129474"
+      "scraped_at": "2026-11-29T12:25:53.382385"
     },
     {
       "title": "Hra, která se zvrtla",
@@ -4078,9 +4109,19 @@
           "text": "27.1 | 19:00",
           "date": "2027-01-27",
           "time": "19:00"
+        },
+        {
+          "text": "27.2 | 19:00",
+          "date": "2027-02-27",
+          "time": "19:00"
+        },
+        {
+          "text": "28.2 | 18:00",
+          "date": "2027-02-28",
+          "time": "18:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:48:12.148516"
+      "scraped_at": "2026-11-29T12:32:25.391635"
     },
     {
       "title": "Babylon balet",
@@ -4095,11 +4136,6 @@
       "is_critic_verified": false,
       "rating_confidence": "user_only",
       "dates": [
-        {
-          "text": "22.11 | 16:00",
-          "date": "2026-11-22",
-          "time": "16:00"
-        },
         {
           "text": "8.1 | 19:00",
           "date": "2027-01-08",
@@ -4121,7 +4157,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:58:20.796833"
+      "scraped_at": "2026-11-29T12:44:09.402145"
     },
     {
       "title": "Giselle",
@@ -4167,7 +4203,7 @@
           "time": "18:30"
         }
       ],
-      "scraped_at": "2026-11-22T12:01:08.683280"
+      "scraped_at": "2026-11-29T12:44:25.049717"
     },
     {
       "title": "Nejen Mozart!",
@@ -4203,7 +4239,28 @@
           "time": "18:30"
         }
       ],
-      "scraped_at": "2026-11-22T12:01:25.117280"
+      "scraped_at": "2026-11-29T12:44:37.243654"
+    },
+    {
+      "title": "Soudný den",
+      "theater_name": "Komorní scéna Aréna",
+      "city": "Ostrava",
+      "region": "Moravskoslezský kraj",
+      "source_url": "https://www.i-divadlo.cz/divadlo/komorni-scena-arena/soudny-den",
+      "editorial_rating": null,
+      "user_rating": 80.0,
+      "cqi": 80.0,
+      "review_count": 7,
+      "is_critic_verified": false,
+      "rating_confidence": "user_only",
+      "dates": [
+        {
+          "text": "4.1 | 18:30 | mimo předplatné",
+          "date": "2027-01-04",
+          "time": "18:30"
+        }
+      ],
+      "scraped_at": "2026-11-29T12:47:55.529773"
     },
     {
       "title": "Povídání o pejskovi a kočičce",
@@ -4218,16 +4275,6 @@
       "is_critic_verified": false,
       "rating_confidence": "user_only",
       "dates": [
-        {
-          "text": "22.11 | 15:00",
-          "date": "2026-11-22",
-          "time": "15:00"
-        },
-        {
-          "text": "22.11 | 17:00",
-          "date": "2026-11-22",
-          "time": "17:00"
-        },
         {
           "text": "17.12 | 10:00",
           "date": "2026-12-17",
@@ -4264,7 +4311,7 @@
           "time": "10:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:05:43.006614"
+      "scraped_at": "2026-11-29T12:50:30.492810"
     },
     {
       "title": "Posviťme si na světlo",
@@ -4285,7 +4332,7 @@
           "time": "16:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:11:42.745004"
+      "scraped_at": "2026-11-29T12:54:31.971684"
     },
     {
       "title": "Sůl nad zlato",
@@ -4306,58 +4353,7 @@
           "time": "15:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:12:02.618144"
-    },
-    {
-      "title": "Dorian",
-      "theater_name": "Východočeské divadlo",
-      "city": "Pardubice",
-      "region": "Pardubický kraj",
-      "source_url": "https://www.i-divadlo.cz/divadlo/vychodoceske-divadlo/dorian",
-      "editorial_rating": null,
-      "user_rating": 80.0,
-      "cqi": 80.0,
-      "review_count": 4,
-      "is_critic_verified": false,
-      "rating_confidence": "user_only",
-      "dates": [
-        {
-          "text": "24.11 | 18:00 | N 1",
-          "date": "2026-11-24",
-          "time": "18:00"
-        },
-        {
-          "text": "25.11 | 18:00 | N 2",
-          "date": "2026-11-25",
-          "time": "18:00"
-        },
-        {
-          "text": "3.12 | 18:00 | N 3 + N4",
-          "date": "2026-12-03",
-          "time": "18:00"
-        },
-        {
-          "text": "22.12 | 10:00 | ŠK",
-          "date": "2026-12-22",
-          "time": "10:00"
-        },
-        {
-          "text": "16.1 | 19:00 | P1 C + P2C",
-          "date": "2027-01-16",
-          "time": "19:00"
-        },
-        {
-          "text": "19.1 | 19:00 | M 3",
-          "date": "2027-01-19",
-          "time": "19:00"
-        },
-        {
-          "text": "31.1 | 19:00 | P2 B",
-          "date": "2027-01-31",
-          "time": "19:00"
-        }
-      ],
-      "scraped_at": "2026-11-22T12:23:32.808565"
+      "scraped_at": "2026-11-29T12:54:49.184867"
     },
     {
       "title": "Chvilky",
@@ -4378,7 +4374,7 @@
           "time": "16:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:26:03.831286"
+      "scraped_at": "2026-11-29T13:07:33.227071"
     },
     {
       "title": "1968",
@@ -4429,7 +4425,7 @@
           "time": "10:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:30:03.430729"
+      "scraped_at": "2026-11-29T13:11:44.227110"
     },
     {
       "title": "Drama v kostce, pokus 2 - Mystérium skutečnosti",
@@ -4460,7 +4456,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:20:14.670572"
+      "scraped_at": "2026-11-29T12:06:20.435845"
     },
     {
       "title": "Pan Polštář",
@@ -4471,15 +4467,10 @@
       "editorial_rating": 78.0,
       "user_rating": 84.0,
       "cqi": 79.8,
-      "review_count": 142,
+      "review_count": 144,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "24.11 | 19:00",
-          "date": "2026-11-24",
-          "time": "19:00"
-        },
         {
           "text": "7.12 | 19:00",
           "date": "2026-12-07",
@@ -4489,9 +4480,14 @@
           "text": "18.1 | 19:00",
           "date": "2027-01-18",
           "time": "19:00"
+        },
+        {
+          "text": "10.2 | 19:00",
+          "date": "2027-02-10",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:13:25.416546"
+      "scraped_at": "2026-11-29T11:59:34.394372"
     },
     {
       "title": "Hon",
@@ -4502,7 +4498,7 @@
       "editorial_rating": 80.0,
       "user_rating": 79.0,
       "cqi": 79.7,
-      "review_count": 38,
+      "review_count": 39,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
@@ -4517,7 +4513,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:03:08.897473"
+      "scraped_at": "2026-11-29T11:49:55.150069"
     },
     {
       "title": "Plíce",
@@ -4528,7 +4524,7 @@
       "editorial_rating": 80.0,
       "user_rating": 79.0,
       "cqi": 79.7,
-      "review_count": 20,
+      "review_count": 21,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
@@ -4583,7 +4579,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:17:24.339862"
+      "scraped_at": "2026-11-29T12:03:02.866989"
     },
     {
       "title": "Můj boj. Zamilovaný muž",
@@ -4614,7 +4610,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:03:19.678974"
+      "scraped_at": "2026-11-29T11:50:04.157795"
     },
     {
       "title": "Jesus Christ Superstar",
@@ -4670,7 +4666,7 @@
           "time": "16:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:59:12.726118"
+      "scraped_at": "2026-11-29T12:42:28.014003"
     },
     {
       "title": "Radostný výlet",
@@ -4706,7 +4702,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:01:11.372445"
+      "scraped_at": "2026-11-29T11:48:12.806303"
     },
     {
       "title": "Klec bláznů",
@@ -4717,15 +4713,10 @@
       "editorial_rating": 78.0,
       "user_rating": 82.0,
       "cqi": 79.2,
-      "review_count": 110,
+      "review_count": 111,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "28.11 | 19:00 | vyprodáno",
-          "date": "2026-11-28",
-          "time": "19:00"
-        },
         {
           "text": "19.12 | 19:00 | S českými titulky pro neslyšící",
           "date": "2026-12-19",
@@ -4750,9 +4741,19 @@
           "text": "18.2 | 19:00 | Zadané představení; zadáno",
           "date": "2027-02-18",
           "time": "19:00"
+        },
+        {
+          "text": "22.2 | 19:00",
+          "date": "2027-02-22",
+          "time": "19:00"
+        },
+        {
+          "text": "27.2 | 19:00",
+          "date": "2027-02-27",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:57:58.860153"
+      "scraped_at": "2026-11-29T11:44:56.168409"
     },
     {
       "title": "294 statečných",
@@ -4768,11 +4769,6 @@
       "rating_confidence": "full",
       "dates": [
         {
-          "text": "23.11 | 19:00",
-          "date": "2026-11-23",
-          "time": "19:00"
-        },
-        {
           "text": "16.12 | 19:00",
           "date": "2026-12-16",
           "time": "19:00"
@@ -4783,7 +4779,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:06:48.977574"
+      "scraped_at": "2026-11-29T11:53:30.148040"
     },
     {
       "title": "Don Quijote",
@@ -4814,7 +4810,7 @@
           "time": "17:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:50:36.673124"
+      "scraped_at": "2026-11-29T12:34:26.199766"
     },
     {
       "title": "Vyhnání Gerty Schnirch",
@@ -4825,7 +4821,7 @@
       "editorial_rating": 77.0,
       "user_rating": 84.0,
       "cqi": 79.1,
-      "review_count": 95,
+      "review_count": 96,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
@@ -4845,7 +4841,7 @@
           "time": "17:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:55:38.122680"
+      "scraped_at": "2026-11-29T12:39:18.609852"
     },
     {
       "title": "Žena filmového kritika",
@@ -4860,11 +4856,6 @@
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "27.11 | 19:30",
-          "date": "2026-11-27",
-          "time": "19:30"
-        },
         {
           "text": "5.12 | 19:30",
           "date": "2026-12-05",
@@ -4886,7 +4877,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:08:46.116793"
+      "scraped_at": "2026-11-29T11:55:01.212334"
     },
     {
       "title": "Iluze",
@@ -4922,73 +4913,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:16:17.965044"
-    },
-    {
-      "title": "Otec v šestinedělí",
-      "theater_name": "Divadlo Hybernia",
-      "city": "Praha",
-      "region": "Praha",
-      "source_url": "https://www.i-divadlo.cz/divadlo/divadlo-hybernia/otec-v-sestinedeli",
-      "editorial_rating": null,
-      "user_rating": 79.0,
-      "cqi": 79.0,
-      "review_count": 32,
-      "is_critic_verified": false,
-      "rating_confidence": "user_only",
-      "dates": [
-        {
-          "text": "15.12 | 19:00 | Anglické titulky; Hudební komedie; NOMINACE THALIE; one-man show",
-          "date": "2026-12-15",
-          "time": "19:00"
-        },
-        {
-          "text": "12.1 | 19:00 | Anglické titulky; Hudební komedie; NOMINACE THALIE; one-man show",
-          "date": "2027-01-12",
-          "time": "19:00"
-        },
-        {
-          "text": "2.2 | 19:00 | Anglické titulky; Hudební komedie; NOMINACE THALIE; one-man show",
-          "date": "2027-02-02",
-          "time": "19:00"
-        },
-        {
-          "text": "28.2 | 19:00 | Anglické titulky; Hudební komedie; NOMINACE THALIE; one-man show",
-          "date": "2027-02-28",
-          "time": "19:00"
-        },
-        {
-          "text": "16.3 | 19:00 | Anglické titulky; Hudební komedie; NOMINACE THALIE; one-man show",
-          "date": "2027-03-16",
-          "time": "19:00"
-        },
-        {
-          "text": "1.4 | 19:00 | Anglické titulky; Hudební komedie; NOMINACE THALIE; one-man show",
-          "date": "2027-04-01",
-          "time": "19:00"
-        },
-        {
-          "text": "18.4 | 19:00 | Anglické titulky; Hudební komedie; NOMINACE THALIE; one-man show",
-          "date": "2027-04-18",
-          "time": "19:00"
-        },
-        {
-          "text": "14.5 | 19:00 | Anglické titulky; Hudební komedie; NOMINACE THALIE; one-man show",
-          "date": "2027-05-14",
-          "time": "19:00"
-        },
-        {
-          "text": "25.5 | 19:00 | Anglické titulky; Hudební komedie; NOMINACE THALIE; one-man show",
-          "date": "2027-05-25",
-          "time": "19:00"
-        },
-        {
-          "text": "20.6 | 18:00 | Anglické titulky; Hudební komedie; NOMINACE THALIE; one-man show",
-          "date": "2027-06-20",
-          "time": "18:00"
-        }
-      ],
-      "scraped_at": "2026-11-22T11:33:33.746451"
+      "scraped_at": "2026-11-29T12:02:02.838715"
     },
     {
       "title": "Déšť",
@@ -5003,11 +4928,6 @@
       "is_critic_verified": false,
       "rating_confidence": "user_only",
       "dates": [
-        {
-          "text": "25.11 | 19:00",
-          "date": "2026-11-25",
-          "time": "19:00"
-        },
         {
           "text": "21.12 | 19:00",
           "date": "2026-12-21",
@@ -5024,7 +4944,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:42:00.184451"
+      "scraped_at": "2026-11-29T12:26:45.478207"
     },
     {
       "title": "Rebelky",
@@ -5045,53 +4965,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:53:29.062472"
-    },
-    {
-      "title": "Bůh",
-      "theater_name": "Národní divadlo moravskoslezské",
-      "city": "Ostrava",
-      "region": "Moravskoslezský kraj",
-      "source_url": "https://www.i-divadlo.cz/divadlo/narodni-divadlo-moravskoslezske/buh",
-      "editorial_rating": null,
-      "user_rating": 79.0,
-      "cqi": 79.0,
-      "review_count": 10,
-      "is_critic_verified": false,
-      "rating_confidence": "user_only",
-      "dates": [
-        {
-          "text": "26.11 | 18:30",
-          "date": "2026-11-26",
-          "time": "18:30"
-        },
-        {
-          "text": "9.12 | 18:30 | II.",
-          "date": "2026-12-09",
-          "time": "18:30"
-        },
-        {
-          "text": "8.1 | 18:30 | D",
-          "date": "2027-01-08",
-          "time": "18:30"
-        },
-        {
-          "text": "20.1 | 18:30 | F",
-          "date": "2027-01-20",
-          "time": "18:30"
-        },
-        {
-          "text": "6.2 | 18:30 | PS2",
-          "date": "2027-02-06",
-          "time": "18:30"
-        },
-        {
-          "text": "13.3 | 18:30 | PS",
-          "date": "2027-03-13",
-          "time": "18:30"
-        }
-      ],
-      "scraped_at": "2026-11-22T11:59:48.994977"
+      "scraped_at": "2026-11-29T12:37:09.014669"
     },
     {
       "title": "Amatéři",
@@ -5112,12 +4986,12 @@
           "time": "19:00"
         },
         {
-          "text": "6.12 | 16:00 | VYPRODÁNO",
+          "text": "6.12 | 16:00",
           "date": "2026-12-06",
           "time": "16:00"
         },
         {
-          "text": "6.12 | 20:00 | VYPRODÁNO",
+          "text": "6.12 | 20:00",
           "date": "2026-12-06",
           "time": "20:00"
         },
@@ -5172,7 +5046,7 @@
           "time": "20:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:35:03.575857"
+      "scraped_at": "2026-11-29T12:20:38.184681"
     },
     {
       "title": "Líp se loučí v neděli (Tell Me on a Sunday)",
@@ -5213,7 +5087,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:00:32.406631"
+      "scraped_at": "2026-11-29T12:43:49.820136"
     },
     {
       "title": "Vykouření",
@@ -5234,7 +5108,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:51:18.445793"
+      "scraped_at": "2026-11-29T12:35:10.017189"
     },
     {
       "title": "RED",
@@ -5250,11 +5124,6 @@
       "rating_confidence": "full",
       "dates": [
         {
-          "text": "27.11 | 19:00",
-          "date": "2026-11-27",
-          "time": "19:00"
-        },
-        {
           "text": "20.12 | 19:00",
           "date": "2026-12-20",
           "time": "19:00"
@@ -5262,6 +5131,11 @@
         {
           "text": "22.1 | 19:00",
           "date": "2027-01-22",
+          "time": "19:00"
+        },
+        {
+          "text": "1.2 | 19:00",
+          "date": "2027-02-01",
           "time": "19:00"
         },
         {
@@ -5275,7 +5149,53 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:09:31.416590"
+      "scraped_at": "2026-11-29T11:56:28.108251"
+    },
+    {
+      "title": "Winton",
+      "theater_name": "Městské divadlo Brno",
+      "city": "Brno",
+      "region": "Jihomoravský kraj",
+      "source_url": "https://www.i-divadlo.cz/divadlo/mestske-divadlo-brno/winton",
+      "editorial_rating": 80.0,
+      "user_rating": 74.0,
+      "cqi": 78.2,
+      "review_count": 33,
+      "is_critic_verified": true,
+      "rating_confidence": "full",
+      "dates": [
+        {
+          "text": "15.2 | 19:00",
+          "date": "2027-02-15",
+          "time": "19:00"
+        },
+        {
+          "text": "16.2 | 19:00",
+          "date": "2027-02-16",
+          "time": "19:00"
+        },
+        {
+          "text": "19.2 | 19:00",
+          "date": "2027-02-19",
+          "time": "19:00"
+        },
+        {
+          "text": "20.2 | 14:00",
+          "date": "2027-02-20",
+          "time": "14:00"
+        },
+        {
+          "text": "20.2 | 18:00",
+          "date": "2027-02-20",
+          "time": "18:00"
+        },
+        {
+          "text": "21.2 | 19:00",
+          "date": "2027-02-21",
+          "time": "19:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T12:32:06.077098"
     },
     {
       "title": "Prezidentky",
@@ -5301,7 +5221,276 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:55:02.183745"
+      "scraped_at": "2026-11-29T12:38:49.028452"
+    },
+    {
+      "title": "Já, secese",
+      "theater_name": "Divadlo Hybernia",
+      "city": "Praha",
+      "region": "Praha",
+      "source_url": "https://www.i-divadlo.cz/divadlo/divadlo-hybernia/ja-secese",
+      "editorial_rating": null,
+      "user_rating": 78.0,
+      "cqi": 78.0,
+      "review_count": 25,
+      "is_critic_verified": false,
+      "rating_confidence": "user_only",
+      "dates": [
+        {
+          "text": "29.11 | 14:00 | česká i anglická audio verze; Show",
+          "date": "2026-11-29",
+          "time": "14:00"
+        },
+        {
+          "text": "29.11 | 18:00 | DERNIÉRA; česká i anglická audio verze; Show",
+          "date": "2026-11-29",
+          "time": "18:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T12:19:02.351704"
+    },
+    {
+      "title": "Holky jako květ",
+      "theater_name": "Studio DVA",
+      "city": "Praha",
+      "region": "Praha",
+      "source_url": "https://www.i-divadlo.cz/divadlo/studio-dva/holky-jako-kvet",
+      "editorial_rating": null,
+      "user_rating": 78.0,
+      "cqi": 78.0,
+      "review_count": 21,
+      "is_critic_verified": false,
+      "rating_confidence": "user_only",
+      "dates": [
+        {
+          "text": "4.12 | 19:00",
+          "date": "2026-12-04",
+          "time": "19:00"
+        },
+        {
+          "text": "7.2 | 20:00",
+          "date": "2027-02-07",
+          "time": "20:00"
+        },
+        {
+          "text": "7.3 | 20:00",
+          "date": "2027-03-07",
+          "time": "20:00"
+        },
+        {
+          "text": "19.4 | 19:00",
+          "date": "2027-04-19",
+          "time": "19:00"
+        },
+        {
+          "text": "27.5 | 19:00",
+          "date": "2027-05-27",
+          "time": "19:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T12:21:09.657961"
+    },
+    {
+      "title": "Šest tanečních hodin v šesti týdnech",
+      "theater_name": "Divadlo Bolka Polívky",
+      "city": "Brno",
+      "region": "Jihomoravský kraj",
+      "source_url": "https://www.i-divadlo.cz/divadlo/divadlo-bolka-polivky/sest-tanecnich-hodin-v-sesti-tydnech",
+      "editorial_rating": null,
+      "user_rating": 78.0,
+      "cqi": 78.0,
+      "review_count": 29,
+      "is_critic_verified": false,
+      "rating_confidence": "user_only",
+      "dates": [
+        {
+          "text": "3.4 | 17:00 | Divadlo Bez zábradlí",
+          "date": "2027-04-03",
+          "time": "17:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T12:37:27.710816"
+    },
+    {
+      "title": "Ztratili jsme Stalina",
+      "theater_name": "Divadlo Bolka Polívky",
+      "city": "Brno",
+      "region": "Jihomoravský kraj",
+      "source_url": "https://www.i-divadlo.cz/divadlo/divadlo-bolka-polivky/ztratili-jsme-stalina",
+      "editorial_rating": null,
+      "user_rating": 78.0,
+      "cqi": 78.0,
+      "review_count": 5,
+      "is_critic_verified": false,
+      "rating_confidence": "user_only",
+      "dates": [
+        {
+          "text": "4.12 | 19:00",
+          "date": "2026-12-04",
+          "time": "19:00"
+        },
+        {
+          "text": "22.12 | 19:00",
+          "date": "2026-12-22",
+          "time": "19:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T12:37:37.272752"
+    },
+    {
+      "title": "O líné babičce",
+      "theater_name": "Národní divadlo moravskoslezské",
+      "city": "Ostrava",
+      "region": "Moravskoslezský kraj",
+      "source_url": "https://www.i-divadlo.cz/divadlo/narodni-divadlo-moravskoslezske/o-line-babicce",
+      "editorial_rating": null,
+      "user_rating": 78.0,
+      "cqi": 78.0,
+      "review_count": 5,
+      "is_critic_verified": false,
+      "rating_confidence": "user_only",
+      "dates": [
+        {
+          "text": "29.11 | 11:00",
+          "date": "2026-11-29",
+          "time": "11:00"
+        },
+        {
+          "text": "29.11 | 16:00",
+          "date": "2026-11-29",
+          "time": "16:00"
+        },
+        {
+          "text": "6.12 | 10:00",
+          "date": "2026-12-06",
+          "time": "10:00"
+        },
+        {
+          "text": "21.2 | 16:00",
+          "date": "2027-02-21",
+          "time": "16:00"
+        },
+        {
+          "text": "27.2 | 16:00 | DERNIÉRA",
+          "date": "2027-02-27",
+          "time": "16:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T12:41:40.703279"
+    },
+    {
+      "title": "Láska mezi nebem a zemí",
+      "theater_name": "Moravské divadlo Olomouc",
+      "city": "Olomouc",
+      "region": "Olomoucký kraj",
+      "source_url": "https://www.i-divadlo.cz/divadlo/moravske-divadlo-olomouc/laska-mezi-nebem-a-zemi",
+      "editorial_rating": null,
+      "user_rating": 78.0,
+      "cqi": 78.0,
+      "review_count": 6,
+      "is_critic_verified": false,
+      "rating_confidence": "user_only",
+      "dates": [
+        {
+          "text": "7.12 | 19:00 | Velký sál | Skupina K",
+          "date": "2026-12-07",
+          "time": "19:00"
+        },
+        {
+          "text": "24.1 | 14:30 | Velký sál | Skupina NO",
+          "date": "2027-01-24",
+          "time": "14:30"
+        },
+        {
+          "text": "8.2 | 19:00 | Velký sál | Skupina A; KMD Arter - 50 %",
+          "date": "2027-02-08",
+          "time": "19:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T13:08:41.161862"
+    },
+    {
+      "title": "V hlavní roli JÁ",
+      "theater_name": "Moravské divadlo Olomouc",
+      "city": "Olomouc",
+      "region": "Olomoucký kraj",
+      "source_url": "https://www.i-divadlo.cz/divadlo/moravske-divadlo-olomouc/v-hlavni-roli-ja",
+      "editorial_rating": null,
+      "user_rating": 78.0,
+      "cqi": 78.0,
+      "review_count": 4,
+      "is_critic_verified": false,
+      "rating_confidence": "user_only",
+      "dates": [
+        {
+          "text": "31.1 | 19:00 | Sedmička, Sokolská 7, Ol.",
+          "date": "2027-01-31",
+          "time": "19:00"
+        },
+        {
+          "text": "19.2 | 19:00 | Sedmička, Sokolská 7, Ol.",
+          "date": "2027-02-19",
+          "time": "19:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T13:09:18.690362"
+    },
+    {
+      "title": "Srpen v zemi indiánů",
+      "theater_name": "Jihočeské divadlo",
+      "city": "České Budějovice",
+      "region": "Jihočeský kraj",
+      "source_url": "https://www.i-divadlo.cz/divadlo/jihoceske-divadlo/srpen-v-zemi-indianu",
+      "editorial_rating": null,
+      "user_rating": 78.0,
+      "cqi": 78.0,
+      "review_count": 4,
+      "is_critic_verified": false,
+      "rating_confidence": "user_only",
+      "dates": [
+        {
+          "text": "10.12 | 19:00",
+          "date": "2026-12-10",
+          "time": "19:00"
+        },
+        {
+          "text": "15.1 | 19:00",
+          "date": "2027-01-15",
+          "time": "19:00"
+        },
+        {
+          "text": "13.2 | 18:00 | Lektorský úvod",
+          "date": "2027-02-13",
+          "time": "18:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T13:12:13.173193"
+    },
+    {
+      "title": "Královny",
+      "theater_name": "Moravské divadlo Olomouc",
+      "city": "Olomouc",
+      "region": "Olomoucký kraj",
+      "source_url": "https://www.i-divadlo.cz/divadlo/moravske-divadlo-olomouc/kralovny",
+      "editorial_rating": 80.0,
+      "user_rating": 73.0,
+      "cqi": 77.9,
+      "review_count": 8,
+      "is_critic_verified": true,
+      "rating_confidence": "full",
+      "dates": [
+        {
+          "text": "23.12 | 19:00 | Sedmička, Sokolská 7, Ol.",
+          "date": "2026-12-23",
+          "time": "19:00"
+        },
+        {
+          "text": "6.2 | 19:00 | Sedmička, Sokolská 7, Ol.",
+          "date": "2027-02-06",
+          "time": "19:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T13:08:34.502176"
     },
     {
       "title": "Rande s feministou",
@@ -5310,9 +5499,9 @@
       "region": "Praha",
       "source_url": "https://www.i-divadlo.cz/divadlo/divadlo-ungelt/rande-s-feministou",
       "editorial_rating": 75.0,
-      "user_rating": 85.0,
-      "cqi": 78.0,
-      "review_count": 42,
+      "user_rating": 84.0,
+      "cqi": 77.7,
+      "review_count": 43,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
@@ -5327,7 +5516,7 @@
           "time": "19:00"
         },
         {
-          "text": "3.4 | 19:00",
+          "text": "3.4 | 19:00 | Vyprodáno",
           "date": "2027-04-03",
           "time": "19:00"
         },
@@ -5402,141 +5591,7 @@
           "time": "20:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:30:05.558133"
-    },
-    {
-      "title": "Já, secese",
-      "theater_name": "Divadlo Hybernia",
-      "city": "Praha",
-      "region": "Praha",
-      "source_url": "https://www.i-divadlo.cz/divadlo/divadlo-hybernia/ja-secese",
-      "editorial_rating": null,
-      "user_rating": 78.0,
-      "cqi": 78.0,
-      "review_count": 24,
-      "is_critic_verified": false,
-      "rating_confidence": "user_only",
-      "dates": [
-        {
-          "text": "29.11 | 14:00 | česká i anglická audio verze; Show",
-          "date": "2026-11-29",
-          "time": "14:00"
-        },
-        {
-          "text": "29.11 | 18:00 | DERNIÉRA; česká i anglická audio verze; Show",
-          "date": "2026-11-29",
-          "time": "18:00"
-        }
-      ],
-      "scraped_at": "2026-11-22T11:33:25.587183"
-    },
-    {
-      "title": "Holky jako květ",
-      "theater_name": "Studio DVA",
-      "city": "Praha",
-      "region": "Praha",
-      "source_url": "https://www.i-divadlo.cz/divadlo/studio-dva/holky-jako-kvet",
-      "editorial_rating": null,
-      "user_rating": 78.0,
-      "cqi": 78.0,
-      "review_count": 21,
-      "is_critic_verified": false,
-      "rating_confidence": "user_only",
-      "dates": [
-        {
-          "text": "4.12 | 19:00",
-          "date": "2026-12-04",
-          "time": "19:00"
-        },
-        {
-          "text": "7.2 | 20:00",
-          "date": "2027-02-07",
-          "time": "20:00"
-        },
-        {
-          "text": "7.3 | 20:00",
-          "date": "2027-03-07",
-          "time": "20:00"
-        },
-        {
-          "text": "19.4 | 19:00",
-          "date": "2027-04-19",
-          "time": "19:00"
-        },
-        {
-          "text": "27.5 | 19:00",
-          "date": "2027-05-27",
-          "time": "19:00"
-        }
-      ],
-      "scraped_at": "2026-11-22T11:35:51.451080"
-    },
-    {
-      "title": "Ztratili jsme Stalina",
-      "theater_name": "Divadlo Bolka Polívky",
-      "city": "Brno",
-      "region": "Jihomoravský kraj",
-      "source_url": "https://www.i-divadlo.cz/divadlo/divadlo-bolka-polivky/ztratili-jsme-stalina",
-      "editorial_rating": null,
-      "user_rating": 78.0,
-      "cqi": 78.0,
-      "review_count": 5,
-      "is_critic_verified": false,
-      "rating_confidence": "user_only",
-      "dates": [
-        {
-          "text": "4.12 | 19:00",
-          "date": "2026-12-04",
-          "time": "19:00"
-        },
-        {
-          "text": "22.12 | 19:00",
-          "date": "2026-12-22",
-          "time": "19:00"
-        }
-      ],
-      "scraped_at": "2026-11-22T11:53:51.261358"
-    },
-    {
-      "title": "O líné babičce",
-      "theater_name": "Národní divadlo moravskoslezské",
-      "city": "Ostrava",
-      "region": "Moravskoslezský kraj",
-      "source_url": "https://www.i-divadlo.cz/divadlo/narodni-divadlo-moravskoslezske/o-line-babicce",
-      "editorial_rating": null,
-      "user_rating": 78.0,
-      "cqi": 78.0,
-      "review_count": 5,
-      "is_critic_verified": false,
-      "rating_confidence": "user_only",
-      "dates": [
-        {
-          "text": "29.11 | 11:00",
-          "date": "2026-11-29",
-          "time": "11:00"
-        },
-        {
-          "text": "29.11 | 16:00",
-          "date": "2026-11-29",
-          "time": "16:00"
-        },
-        {
-          "text": "6.12 | 10:00",
-          "date": "2026-12-06",
-          "time": "10:00"
-        },
-        {
-          "text": "21.2 | 16:00",
-          "date": "2027-02-21",
-          "time": "16:00"
-        },
-        {
-          "text": "27.2 | 16:00 | DERNIÉRA",
-          "date": "2027-02-27",
-          "time": "16:00"
-        }
-      ],
-      "scraped_at": "2026-11-22T12:00:36.876866"
+      "scraped_at": "2026-11-29T12:15:48.302520"
     },
     {
       "title": "Evita",
@@ -5545,9 +5600,9 @@
       "region": "Olomoucký kraj",
       "source_url": "https://www.i-divadlo.cz/divadlo/moravske-divadlo-olomouc/evita",
       "editorial_rating": 75.0,
-      "user_rating": 85.0,
-      "cqi": 78.0,
-      "review_count": 24,
+      "user_rating": 84.0,
+      "cqi": 77.7,
+      "review_count": 25,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
@@ -5582,95 +5637,7 @@
           "time": "16:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:26:14.830206"
-    },
-    {
-      "title": "V hlavní roli JÁ",
-      "theater_name": "Moravské divadlo Olomouc",
-      "city": "Olomouc",
-      "region": "Olomoucký kraj",
-      "source_url": "https://www.i-divadlo.cz/divadlo/moravske-divadlo-olomouc/v-hlavni-roli-ja",
-      "editorial_rating": null,
-      "user_rating": 78.0,
-      "cqi": 78.0,
-      "review_count": 4,
-      "is_critic_verified": false,
-      "rating_confidence": "user_only",
-      "dates": [
-        {
-          "text": "28.11 | 19:00 | Sedmička, Sokolská 7, Ol.",
-          "date": "2026-11-28",
-          "time": "19:00"
-        },
-        {
-          "text": "31.1 | 19:00 | Sedmička, Sokolská 7, Ol.",
-          "date": "2027-01-31",
-          "time": "19:00"
-        },
-        {
-          "text": "19.2 | 19:00 | Sedmička, Sokolská 7, Ol.",
-          "date": "2027-02-19",
-          "time": "19:00"
-        }
-      ],
-      "scraped_at": "2026-11-22T12:27:36.847744"
-    },
-    {
-      "title": "Srpen v zemi indiánů",
-      "theater_name": "Jihočeské divadlo",
-      "city": "České Budějovice",
-      "region": "Jihočeský kraj",
-      "source_url": "https://www.i-divadlo.cz/divadlo/jihoceske-divadlo/srpen-v-zemi-indianu",
-      "editorial_rating": null,
-      "user_rating": 78.0,
-      "cqi": 78.0,
-      "review_count": 4,
-      "is_critic_verified": false,
-      "rating_confidence": "user_only",
-      "dates": [
-        {
-          "text": "10.12 | 19:00",
-          "date": "2026-12-10",
-          "time": "19:00"
-        },
-        {
-          "text": "15.1 | 19:00",
-          "date": "2027-01-15",
-          "time": "19:00"
-        },
-        {
-          "text": "13.2 | 18:00 | Lektorský úvod",
-          "date": "2027-02-13",
-          "time": "18:00"
-        }
-      ],
-      "scraped_at": "2026-11-22T12:30:43.264198"
-    },
-    {
-      "title": "Královny",
-      "theater_name": "Moravské divadlo Olomouc",
-      "city": "Olomouc",
-      "region": "Olomoucký kraj",
-      "source_url": "https://www.i-divadlo.cz/divadlo/moravske-divadlo-olomouc/kralovny",
-      "editorial_rating": 80.0,
-      "user_rating": 73.0,
-      "cqi": 77.9,
-      "review_count": 8,
-      "is_critic_verified": true,
-      "rating_confidence": "full",
-      "dates": [
-        {
-          "text": "23.12 | 19:00 | Sedmička, Sokolská 7, Ol.",
-          "date": "2026-12-23",
-          "time": "19:00"
-        },
-        {
-          "text": "6.2 | 19:00 | Sedmička, Sokolská 7, Ol.",
-          "date": "2027-02-06",
-          "time": "19:00"
-        }
-      ],
-      "scraped_at": "2026-11-22T12:26:44.300810"
+      "scraped_at": "2026-11-29T13:07:58.911457"
     },
     {
       "title": "K.Š.E.F.T.",
@@ -5681,15 +5648,10 @@
       "editorial_rating": 77.0,
       "user_rating": 79.0,
       "cqi": 77.6,
-      "review_count": 160,
+      "review_count": 161,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "28.11 | 19:30",
-          "date": "2026-11-28",
-          "time": "19:30"
-        },
         {
           "text": "16.12 | 19:30",
           "date": "2026-12-16",
@@ -5701,7 +5663,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:00:36.171872"
+      "scraped_at": "2026-11-29T11:47:24.706085"
     },
     {
       "title": "Jméno",
@@ -5727,7 +5689,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:30:16.667047"
+      "scraped_at": "2026-11-29T13:11:13.918563"
     },
     {
       "title": "Zničit",
@@ -5743,11 +5705,6 @@
       "rating_confidence": "full",
       "dates": [
         {
-          "text": "22.11 | 19:30 | ANGLICKÉ TITULKY",
-          "date": "2026-11-22",
-          "time": "19:30"
-        },
-        {
           "text": "3.12 | 19:30 | ANGLICKÉ TITULKY",
           "date": "2026-12-03",
           "time": "19:30"
@@ -5756,9 +5713,14 @@
           "text": "5.1 | 19:30 | + LEKTORSKÝ ÚVOD; anglické titulky",
           "date": "2027-01-05",
           "time": "19:30"
+        },
+        {
+          "text": "16.2 | 19:30 | PŘEDPLATNÉ PRO SKUPINU V; anglické titulky",
+          "date": "2027-02-16",
+          "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:11:00.850268"
+      "scraped_at": "2026-11-29T12:00:32.697259"
     },
     {
       "title": "Švýcarsko",
@@ -5769,15 +5731,10 @@
       "editorial_rating": 77.0,
       "user_rating": 78.0,
       "cqi": 77.3,
-      "review_count": 25,
+      "review_count": 26,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "25.11 | 19:00 | Vyprodáno",
-          "date": "2026-11-25",
-          "time": "19:00"
-        },
         {
           "text": "4.12 | 19:00 | Vyprodáno",
           "date": "2026-12-04",
@@ -5869,7 +5826,7 @@
           "time": "20:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:28:50.100229"
+      "scraped_at": "2026-11-29T12:16:10.034455"
     },
     {
       "title": "Dracula",
@@ -5884,16 +5841,6 @@
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "24.11 | 19:00",
-          "date": "2026-11-24",
-          "time": "19:00"
-        },
-        {
-          "text": "26.11 | 19:00",
-          "date": "2026-11-26",
-          "time": "19:00"
-        },
         {
           "text": "27.12 | 14:00",
           "date": "2026-12-27",
@@ -5935,7 +5882,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:06:38.696141"
+      "scraped_at": "2026-11-29T12:49:28.146040"
     },
     {
       "title": "Vina?",
@@ -5956,7 +5903,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T10:54:38.428805"
+      "scraped_at": "2026-11-29T11:41:49.642115"
     },
     {
       "title": "Časokryt",
@@ -5987,7 +5934,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:02:21.489758"
+      "scraped_at": "2026-11-29T11:48:54.131152"
     },
     {
       "title": "Mešita",
@@ -6002,11 +5949,6 @@
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "22.11 | 19:00 | divadlo Reduta",
-          "date": "2026-11-22",
-          "time": "19:00"
-        },
         {
           "text": "20.12 | 19:00 | divadlo Reduta",
           "date": "2026-12-20",
@@ -6023,7 +5965,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:39:14.552414"
+      "scraped_at": "2026-11-29T12:26:19.022111"
     },
     {
       "title": "Lhář",
@@ -6064,7 +6006,48 @@
           "time": "17:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:40:16.839533"
+      "scraped_at": "2026-11-29T12:25:09.967868"
+    },
+    {
+      "title": "Prachy!",
+      "theater_name": "Městské divadlo Brno",
+      "city": "Brno",
+      "region": "Jihomoravský kraj",
+      "source_url": "https://www.i-divadlo.cz/divadlo/mestske-divadlo-brno/prachy",
+      "editorial_rating": null,
+      "user_rating": 77.0,
+      "cqi": 77.0,
+      "review_count": 11,
+      "is_critic_verified": false,
+      "rating_confidence": "user_only",
+      "dates": [
+        {
+          "text": "30.11 | 19:00",
+          "date": "2026-11-30",
+          "time": "19:00"
+        },
+        {
+          "text": "1.12 | 19:00",
+          "date": "2026-12-01",
+          "time": "19:00"
+        },
+        {
+          "text": "4.12 | 19:00",
+          "date": "2026-12-04",
+          "time": "19:00"
+        },
+        {
+          "text": "5.2 | 19:00",
+          "date": "2027-02-05",
+          "time": "19:00"
+        },
+        {
+          "text": "6.2 | 18:00",
+          "date": "2027-02-06",
+          "time": "18:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T12:30:54.202967"
     },
     {
       "title": "Lazebník sevillský",
@@ -6079,11 +6062,6 @@
       "is_critic_verified": false,
       "rating_confidence": "user_only",
       "dates": [
-        {
-          "text": "25.11 | 18:00 | Třebíč",
-          "date": "2026-11-25",
-          "time": "18:00"
-        },
         {
           "text": "2.12 | 18:00 | Kroměříž",
           "date": "2026-12-02",
@@ -6113,40 +6091,24 @@
           "text": "17.1 | 18:00 | Nový Jičín",
           "date": "2027-01-17",
           "time": "18:00"
-        }
-      ],
-      "scraped_at": "2026-11-22T11:48:26.376348"
-    },
-    {
-      "title": "Prachy!",
-      "theater_name": "Městské divadlo Brno",
-      "city": "Brno",
-      "region": "Jihomoravský kraj",
-      "source_url": "https://www.i-divadlo.cz/divadlo/mestske-divadlo-brno/prachy",
-      "editorial_rating": null,
-      "user_rating": 77.0,
-      "cqi": 77.0,
-      "review_count": 11,
-      "is_critic_verified": false,
-      "rating_confidence": "user_only",
-      "dates": [
-        {
-          "text": "30.11 | 19:00",
-          "date": "2026-11-30",
-          "time": "19:00"
         },
         {
-          "text": "1.12 | 19:00",
-          "date": "2026-12-01",
-          "time": "19:00"
+          "text": "2.2 | 18:00",
+          "date": "2027-02-02",
+          "time": "18:00"
         },
         {
-          "text": "4.12 | 19:00",
-          "date": "2026-12-04",
-          "time": "19:00"
+          "text": "3.2 | 18:00",
+          "date": "2027-02-03",
+          "time": "18:00"
+        },
+        {
+          "text": "21.2 | 18:00",
+          "date": "2027-02-21",
+          "time": "18:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:48:43.693505"
+      "scraped_at": "2026-11-29T12:32:41.431829"
     },
     {
       "title": "S.K.U.P.A.",
@@ -6162,11 +6124,6 @@
       "rating_confidence": "user_only",
       "dates": [
         {
-          "text": "27.11 | 19:00 | Zvýhodněná cena pro seniory a studenty; KMD",
-          "date": "2026-11-27",
-          "time": "19:00"
-        },
-        {
           "text": "7.1 | 19:00 | VD3",
           "date": "2027-01-07",
           "time": "19:00"
@@ -6177,7 +6134,7 @@
           "time": "11:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:06:27.789643"
+      "scraped_at": "2026-11-29T12:49:19.334541"
     },
     {
       "title": "Vtip",
@@ -6208,7 +6165,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:07:58.081699"
+      "scraped_at": "2026-11-29T12:50:34.420030"
     },
     {
       "title": "RAPsodie",
@@ -6244,7 +6201,7 @@
           "time": "18:30"
         }
       ],
-      "scraped_at": "2026-11-22T12:32:26.790810"
+      "scraped_at": "2026-11-29T13:13:47.048317"
     },
     {
       "title": "Mýcení",
@@ -6265,7 +6222,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:03:28.846377"
+      "scraped_at": "2026-11-29T11:50:09.750099"
     },
     {
       "title": "Malý princ",
@@ -6281,7 +6238,7 @@
       "rating_confidence": "full",
       "dates": [
         {
-          "text": "6.12 | 11:00 | VYPRODÁNO",
+          "text": "6.12 | 11:00",
           "date": "2026-12-06",
           "time": "11:00"
         },
@@ -6306,7 +6263,7 @@
           "time": "20:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:36:24.715941"
+      "scraped_at": "2026-11-29T12:21:42.318348"
     },
     {
       "title": "Žáby",
@@ -6325,9 +6282,34 @@
           "text": "13.12 | 20:00 | VYPRODÁNO",
           "date": "2026-12-13",
           "time": "20:00"
+        },
+        {
+          "text": "1.2 | 19:00",
+          "date": "2027-02-01",
+          "time": "19:00"
+        },
+        {
+          "text": "12.3 | 15:00",
+          "date": "2027-03-12",
+          "time": "15:00"
+        },
+        {
+          "text": "7.5 | 19:00",
+          "date": "2027-05-07",
+          "time": "19:00"
+        },
+        {
+          "text": "3.6 | 19:00",
+          "date": "2027-06-03",
+          "time": "19:00"
+        },
+        {
+          "text": "4.6 | 19:00",
+          "date": "2027-06-04",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:38:34.985287"
+      "scraped_at": "2026-11-29T12:23:47.486168"
     },
     {
       "title": "Hana",
@@ -6368,7 +6350,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:40:05.037243"
+      "scraped_at": "2026-11-29T12:24:26.465730"
     },
     {
       "title": "Koza aneb Kdo je Sylvie?",
@@ -6387,35 +6369,105 @@
           "text": "22.1 | 19:00",
           "date": "2027-01-22",
           "time": "19:00"
+        },
+        {
+          "text": "12.2 | 19:00 | Bez zábradlí z.ú.",
+          "date": "2027-02-12",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:06:01.484935"
+      "scraped_at": "2026-11-29T11:52:29.308937"
     },
     {
-      "title": "Company (Přátelé)",
-      "theater_name": "Divadlo J. K. Tyla",
-      "city": "Plzeň",
-      "region": "Plzeňský kraj",
-      "source_url": "https://www.i-divadlo.cz/divadlo/divadlo-jktyla/company",
-      "editorial_rating": 80.0,
-      "user_rating": 69.0,
-      "cqi": 76.7,
-      "review_count": 29,
+      "title": "Harold a Maude",
+      "theater_name": "Studio DVA",
+      "city": "Praha",
+      "region": "Praha",
+      "source_url": "https://www.i-divadlo.cz/divadlo/studio-dva/harold-a-maude",
+      "editorial_rating": 78.0,
+      "user_rating": 73.0,
+      "cqi": 76.5,
+      "review_count": 34,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
         {
-          "text": "25.11 | 19:00",
-          "date": "2026-11-25",
+          "text": "29.11 | 14:00",
+          "date": "2026-11-29",
+          "time": "14:00"
+        },
+        {
+          "text": "3.12 | 19:00",
+          "date": "2026-12-03",
           "time": "19:00"
         },
         {
-          "text": "27.11 | 19:00 | Derniéra",
-          "date": "2026-11-27",
+          "text": "28.12 | 19:00 | VYPRODÁNO",
+          "date": "2026-12-28",
+          "time": "19:00"
+        },
+        {
+          "text": "9.1 | 14:00",
+          "date": "2027-01-09",
+          "time": "14:00"
+        },
+        {
+          "text": "23.1 | 20:00",
+          "date": "2027-01-23",
+          "time": "20:00"
+        },
+        {
+          "text": "6.2 | 20:00",
+          "date": "2027-02-06",
+          "time": "20:00"
+        },
+        {
+          "text": "24.2 | 19:00",
+          "date": "2027-02-24",
+          "time": "19:00"
+        },
+        {
+          "text": "5.3 | 19:00",
+          "date": "2027-03-05",
+          "time": "19:00"
+        },
+        {
+          "text": "22.3 | 14:00",
+          "date": "2027-03-22",
+          "time": "14:00"
+        },
+        {
+          "text": "22.3 | 19:00 | VYPRODÁNO",
+          "date": "2027-03-22",
+          "time": "19:00"
+        },
+        {
+          "text": "27.3 | 14:00",
+          "date": "2027-03-27",
+          "time": "14:00"
+        },
+        {
+          "text": "18.4 | 14:00",
+          "date": "2027-04-18",
+          "time": "14:00"
+        },
+        {
+          "text": "30.4 | 19:00",
+          "date": "2027-04-30",
+          "time": "19:00"
+        },
+        {
+          "text": "15.5 | 20:00",
+          "date": "2027-05-15",
+          "time": "20:00"
+        },
+        {
+          "text": "25.5 | 19:00",
+          "date": "2027-05-25",
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:07:23.853661"
+      "scraped_at": "2026-11-29T12:20:02.403365"
     },
     {
       "title": "2:22 - duchařský příběh",
@@ -6451,7 +6503,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:00:05.662874"
+      "scraped_at": "2026-11-29T11:46:52.408198"
     },
     {
       "title": "Bezruký Frantík",
@@ -6482,7 +6534,7 @@
           "time": "15:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:07:05.153685"
+      "scraped_at": "2026-11-29T11:53:37.508290"
     },
     {
       "title": "Pan Halpern a pan Johnson",
@@ -6493,7 +6545,7 @@
       "editorial_rating": 75.0,
       "user_rating": 79.0,
       "cqi": 76.2,
-      "review_count": 109,
+      "review_count": 110,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
@@ -6578,98 +6630,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:29:49.112688"
-    },
-    {
-      "title": "Harold a Maude",
-      "theater_name": "Studio DVA",
-      "city": "Praha",
-      "region": "Praha",
-      "source_url": "https://www.i-divadlo.cz/divadlo/studio-dva/harold-a-maude",
-      "editorial_rating": 78.0,
-      "user_rating": 72.0,
-      "cqi": 76.2,
-      "review_count": 33,
-      "is_critic_verified": true,
-      "rating_confidence": "full",
-      "dates": [
-        {
-          "text": "29.11 | 14:00",
-          "date": "2026-11-29",
-          "time": "14:00"
-        },
-        {
-          "text": "3.12 | 19:00 | VYPRODÁNO",
-          "date": "2026-12-03",
-          "time": "19:00"
-        },
-        {
-          "text": "28.12 | 19:00 | VYPRODÁNO",
-          "date": "2026-12-28",
-          "time": "19:00"
-        },
-        {
-          "text": "9.1 | 14:00",
-          "date": "2027-01-09",
-          "time": "14:00"
-        },
-        {
-          "text": "23.1 | 20:00",
-          "date": "2027-01-23",
-          "time": "20:00"
-        },
-        {
-          "text": "6.2 | 20:00",
-          "date": "2027-02-06",
-          "time": "20:00"
-        },
-        {
-          "text": "24.2 | 19:00",
-          "date": "2027-02-24",
-          "time": "19:00"
-        },
-        {
-          "text": "5.3 | 19:00",
-          "date": "2027-03-05",
-          "time": "19:00"
-        },
-        {
-          "text": "22.3 | 14:00",
-          "date": "2027-03-22",
-          "time": "14:00"
-        },
-        {
-          "text": "22.3 | 19:00 | VYPRODÁNO",
-          "date": "2027-03-22",
-          "time": "19:00"
-        },
-        {
-          "text": "27.3 | 14:00",
-          "date": "2027-03-27",
-          "time": "14:00"
-        },
-        {
-          "text": "18.4 | 14:00",
-          "date": "2027-04-18",
-          "time": "14:00"
-        },
-        {
-          "text": "30.4 | 19:00",
-          "date": "2027-04-30",
-          "time": "19:00"
-        },
-        {
-          "text": "15.5 | 20:00",
-          "date": "2027-05-15",
-          "time": "20:00"
-        },
-        {
-          "text": "25.5 | 19:00",
-          "date": "2027-05-25",
-          "time": "19:00"
-        }
-      ],
-      "scraped_at": "2026-11-22T11:35:47.618218"
+      "scraped_at": "2026-11-29T12:14:42.943628"
     },
     {
       "title": "In Our Hands",
@@ -6718,9 +6679,14 @@
           "text": "24.4 | 19:00 | Stavovské divadlo",
           "date": "2027-04-24",
           "time": "19:00"
+        },
+        {
+          "text": "7.5 | 19:00 | Stavovské divadlo",
+          "date": "2027-05-07",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:47:17.538028"
+      "scraped_at": "2026-11-29T11:34:49.618215"
     },
     {
       "title": "Čert a Káča",
@@ -6761,7 +6727,7 @@
           "time": "17:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:49:40.242286"
+      "scraped_at": "2026-11-29T11:37:03.266083"
     },
     {
       "title": "Až na ten konec dobrý",
@@ -6777,16 +6743,6 @@
       "rating_confidence": "user_only",
       "dates": [
         {
-          "text": "22.11 | 19:00 | 50. repríza, po skončení představení autogramiáda ve foyer",
-          "date": "2026-11-22",
-          "time": "19:00"
-        },
-        {
-          "text": "23.11 | 19:00",
-          "date": "2026-11-23",
-          "time": "19:00"
-        },
-        {
           "text": "29.1 | 18:00",
           "date": "2027-01-29",
           "time": "18:00"
@@ -6797,7 +6753,7 @@
           "time": "18:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:46:32.425584"
+      "scraped_at": "2026-11-29T12:32:09.361891"
     },
     {
       "title": "Drákula",
@@ -6841,9 +6797,14 @@
           "text": "25.1 | 18:00 | Pardubice",
           "date": "2027-01-25",
           "time": "18:00"
+        },
+        {
+          "text": "24.2 | 19:00",
+          "date": "2027-02-24",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:48:02.667675"
+      "scraped_at": "2026-11-29T12:32:18.091856"
     },
     {
       "title": "Normální detektivní komedie",
@@ -6879,7 +6840,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:51:07.215646"
+      "scraped_at": "2026-11-29T12:35:00.138128"
     },
     {
       "title": "Podivné odpoledne Dr. Zvonka Burkeho",
@@ -6905,7 +6866,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:53:13.599462"
+      "scraped_at": "2026-11-29T12:36:54.841338"
     },
     {
       "title": "Požitkáři",
@@ -6931,7 +6892,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:03:51.737981"
+      "scraped_at": "2026-11-29T11:50:22.144493"
     },
     {
       "title": "Devět křížů",
@@ -6967,7 +6928,7 @@
           "time": "18:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:47:07.004114"
+      "scraped_at": "2026-11-29T12:31:21.886091"
     },
     {
       "title": "Ocelové magnolie",
@@ -6983,11 +6944,6 @@
       "rating_confidence": "full",
       "dates": [
         {
-          "text": "28.11 | 19:00",
-          "date": "2026-11-28",
-          "time": "19:00"
-        },
-        {
           "text": "29.11 | 19:00",
           "date": "2026-11-29",
           "time": "19:00"
@@ -6998,7 +6954,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:48:35.689545"
+      "scraped_at": "2026-11-29T12:30:51.304178"
     },
     {
       "title": "Jak sbalit ženu 2.0",
@@ -7024,7 +6980,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:08:13.792915"
+      "scraped_at": "2026-11-29T11:54:34.106531"
     },
     {
       "title": "Deštivé dny",
@@ -7035,7 +6991,7 @@
       "editorial_rating": 71.0,
       "user_rating": 86.0,
       "cqi": 75.5,
-      "review_count": 189,
+      "review_count": 190,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
@@ -7090,7 +7046,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:29:17.858737"
+      "scraped_at": "2026-11-29T12:15:14.755790"
     },
     {
       "title": "Bůh masakru",
@@ -7101,7 +7057,7 @@
       "editorial_rating": 76.0,
       "user_rating": 74.0,
       "cqi": 75.4,
-      "review_count": 227,
+      "review_count": 228,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
@@ -7111,7 +7067,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:00:13.213404"
+      "scraped_at": "2026-11-29T11:47:07.698737"
     },
     {
       "title": "Žítkovské bohyně",
@@ -7137,7 +7093,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:08:05.506709"
+      "scraped_at": "2026-11-29T11:54:29.007767"
     },
     {
       "title": "Mamma Mia!",
@@ -7233,7 +7189,7 @@
           "time": "18:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:59:25.156217"
+      "scraped_at": "2026-11-29T12:42:43.693839"
     },
     {
       "title": "Láska na první pohřeb",
@@ -7269,7 +7225,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:20:01.401375"
+      "scraped_at": "2026-11-29T13:02:13.773005"
     },
     {
       "title": "Don Giovanni",
@@ -7284,16 +7240,6 @@
       "is_critic_verified": false,
       "rating_confidence": "user_only",
       "dates": [
-        {
-          "text": "22.11 | 19:00 | Anglické titulky",
-          "date": "2026-11-22",
-          "time": "19:00"
-        },
-        {
-          "text": "27.11 | 19:00 | Anglické titulky",
-          "date": "2026-11-27",
-          "time": "19:00"
-        },
         {
           "text": "4.2 | 19:00 | Anglické titulky",
           "date": "2027-02-04",
@@ -7325,7 +7271,7 @@
           "time": "17:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:45:30.349452"
+      "scraped_at": "2026-11-29T11:37:17.446233"
     },
     {
       "title": "Figarova svatba",
@@ -7354,9 +7300,24 @@
           "text": "11.5 | 19:00 | Anglické titulky",
           "date": "2027-05-11",
           "time": "19:00"
+        },
+        {
+          "text": "16.5 | 19:00 | Anglické titulky",
+          "date": "2027-05-16",
+          "time": "19:00"
+        },
+        {
+          "text": "23.5 | 19:00 | Anglické titulky",
+          "date": "2027-05-23",
+          "time": "19:00"
+        },
+        {
+          "text": "29.5 | 19:00 | Anglické titulky",
+          "date": "2027-05-29",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:49:55.296073"
+      "scraped_at": "2026-11-29T11:37:21.115589"
     },
     {
       "title": "Oscar pro Emily",
@@ -7417,7 +7378,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:37:45.566711"
+      "scraped_at": "2026-11-29T12:22:58.380598"
     },
     {
       "title": "Brněnské metro",
@@ -7448,7 +7409,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:40:50.732595"
+      "scraped_at": "2026-11-29T12:25:45.989356"
     },
     {
       "title": "Faidra (Zatmění)",
@@ -7479,7 +7440,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:41:09.806917"
+      "scraped_at": "2026-11-29T12:25:58.456366"
     },
     {
       "title": "Čertova stěna",
@@ -7520,89 +7481,58 @@
           "time": "17:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:43:49.426664"
+      "scraped_at": "2026-11-29T12:28:29.422340"
     },
     {
-      "title": "Velryba",
-      "theater_name": "Národní divadlo moravskoslezské",
-      "city": "Ostrava",
-      "region": "Moravskoslezský kraj",
-      "source_url": "https://www.i-divadlo.cz/divadlo/narodni-divadlo-moravskoslezske/velryba",
+      "title": "Hérečky",
+      "theater_name": "Klicperovo divadlo",
+      "city": "Hradec Králové",
+      "region": "Královéhradecký kraj",
+      "source_url": "https://www.i-divadlo.cz/divadlo/klicperovo-divadlo/herecky",
       "editorial_rating": null,
       "user_rating": 75.0,
       "cqi": 75.0,
-      "review_count": 6,
+      "review_count": 4,
       "is_critic_verified": false,
       "rating_confidence": "user_only",
       "dates": [
         {
-          "text": "22.11 | 16:00 | změna programu (původně Idiot)",
-          "date": "2026-11-22",
-          "time": "16:00"
-        },
-        {
-          "text": "28.11 | 18:30 | PS",
-          "date": "2026-11-28",
-          "time": "18:30"
-        },
-        {
-          "text": "10.12 | 18:30 | C",
-          "date": "2026-12-10",
-          "time": "18:30"
-        },
-        {
-          "text": "19.1 | 18:30 | E",
-          "date": "2027-01-19",
-          "time": "18:30"
-        },
-        {
-          "text": "29.1 | 18:30 | IV.",
-          "date": "2027-01-29",
-          "time": "18:30"
-        },
-        {
-          "text": "14.2 | 15:00 | N",
-          "date": "2027-02-14",
-          "time": "15:00"
-        },
-        {
-          "text": "18.3 | 18:30",
-          "date": "2027-03-18",
-          "time": "18:30"
-        }
-      ],
-      "scraped_at": "2026-11-22T11:58:32.351557"
-    },
-    {
-      "title": "Láska mezi nebem a zemí",
-      "theater_name": "Moravské divadlo Olomouc",
-      "city": "Olomouc",
-      "region": "Olomoucký kraj",
-      "source_url": "https://www.i-divadlo.cz/divadlo/moravske-divadlo-olomouc/laska-mezi-nebem-a-zemi",
-      "editorial_rating": null,
-      "user_rating": 75.0,
-      "cqi": 75.0,
-      "review_count": 5,
-      "is_critic_verified": false,
-      "rating_confidence": "user_only",
-      "dates": [
-        {
-          "text": "7.12 | 19:00 | Velký sál | Skupina K",
-          "date": "2026-12-07",
+          "text": "2.12 | 19:00 | Středy; Komedie",
+          "date": "2026-12-02",
           "time": "19:00"
         },
         {
-          "text": "24.1 | 14:30 | Velký sál | Skupina NO",
-          "date": "2027-01-24",
-          "time": "14:30"
+          "text": "4.12 | 19:00 | Pátky; Komedie",
+          "date": "2026-12-04",
+          "time": "19:00"
         },
         {
-          "text": "8.2 | 19:00 | Velký sál | Skupina A; KMD Arter - 50 %",
-          "date": "2027-02-08",
+          "text": "15.12 | 19:00 | Úterky 1; Komedie",
+          "date": "2026-12-15",
+          "time": "19:00"
+        },
+        {
+          "text": "21.12 | 19:00 | Komedie",
+          "date": "2026-12-21",
+          "time": "19:00"
+        },
+        {
+          "text": "21.1 | 19:00 | Čtvrtky; Komedie",
+          "date": "2027-01-21",
+          "time": "19:00"
+        },
+        {
+          "text": "26.1 | 19:00 | Úterky 2; Komedie",
+          "date": "2027-01-26",
+          "time": "19:00"
+        },
+        {
+          "text": "30.1 | 19:00 | Komedie",
+          "date": "2027-01-30",
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:26:52.034520"
+      "scraped_at": "2026-11-29T13:01:42.200258"
     },
     {
       "title": "La traviata",
@@ -7623,7 +7553,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:28:25.380519"
+      "scraped_at": "2026-11-29T13:10:08.517129"
     },
     {
       "title": "Mladí, krásní a navždy",
@@ -7644,7 +7574,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:30:25.919708"
+      "scraped_at": "2026-11-29T13:12:00.137875"
     },
     {
       "title": "Tiše buší Ploština",
@@ -7663,9 +7593,14 @@
           "text": "8.12 | 17:00 | beseda s herci",
           "date": "2026-12-08",
           "time": "17:00"
+        },
+        {
+          "text": "11.1 | 10:00 | školní představení",
+          "date": "2027-01-11",
+          "time": "10:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:35:24.184344"
+      "scraped_at": "2026-11-29T13:16:24.487035"
     },
     {
       "title": "Už je tady zas!",
@@ -7696,7 +7631,43 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:10:30.144172"
+      "scraped_at": "2026-11-29T11:56:40.121658"
+    },
+    {
+      "title": "Anatomie sebevraždy",
+      "theater_name": "Městská divadla pražská",
+      "city": "Praha",
+      "region": "Praha",
+      "source_url": "https://www.i-divadlo.cz/divadlo/mestska-divadla-prazska/anatomie-sebevrazdy",
+      "editorial_rating": 77.0,
+      "user_rating": 70.0,
+      "cqi": 74.9,
+      "review_count": 6,
+      "is_critic_verified": true,
+      "rating_confidence": "full",
+      "dates": [
+        {
+          "text": "2.12 | 19:00 | + LEKTORSKÝ ÚVOD",
+          "date": "2026-12-02",
+          "time": "19:00"
+        },
+        {
+          "text": "21.1 | 19:00 | + LEKTORSKÝ ÚVOD",
+          "date": "2027-01-21",
+          "time": "19:00"
+        },
+        {
+          "text": "3.2 | 19:00 | + LEKTORSKÝ ÚVOD",
+          "date": "2027-02-03",
+          "time": "19:00"
+        },
+        {
+          "text": "25.2 | 19:00 | + LEKTORSKÝ ÚVOD",
+          "date": "2027-02-25",
+          "time": "19:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T11:58:56.947860"
     },
     {
       "title": "Brácha",
@@ -7762,7 +7733,7 @@
           "time": "20:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:29:05.048532"
+      "scraped_at": "2026-11-29T12:14:57.538881"
     },
     {
       "title": "Paní Dallowayová",
@@ -7773,7 +7744,7 @@
       "editorial_rating": 74.0,
       "user_rating": 76.0,
       "cqi": 74.6,
-      "review_count": 67,
+      "review_count": 68,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
@@ -7808,7 +7779,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:03:39.768337"
+      "scraped_at": "2026-11-29T11:49:02.702526"
     },
     {
       "title": "Paní Bovaryová",
@@ -7864,43 +7835,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:46:56.807619"
-    },
-    {
-      "title": "Dogville",
-      "theater_name": "Divadlo J. K. Tyla",
-      "city": "Plzeň",
-      "region": "Plzeňský kraj",
-      "source_url": "https://www.i-divadlo.cz/divadlo/divadlo-jktyla/dogville",
-      "editorial_rating": 70.0,
-      "user_rating": 85.0,
-      "cqi": 74.5,
-      "review_count": 6,
-      "is_critic_verified": true,
-      "rating_confidence": "full",
-      "dates": [
-        {
-          "text": "26.11 | 19:00",
-          "date": "2026-11-26",
-          "time": "19:00"
-        },
-        {
-          "text": "14.1 | 19:00 | K3",
-          "date": "2027-01-14",
-          "time": "19:00"
-        },
-        {
-          "text": "27.1 | 19:00 | K2",
-          "date": "2027-01-27",
-          "time": "19:00"
-        },
-        {
-          "text": "13.2 | 19:00 | Zvýhodněná cena pro seniory a studenty; VB4",
-          "date": "2027-02-13",
-          "time": "19:00"
-        }
-      ],
-      "scraped_at": "2026-11-22T12:06:03.746602"
+      "scraped_at": "2026-11-29T11:34:30.272849"
     },
     {
       "title": "Cyrano",
@@ -7915,11 +7850,6 @@
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "23.11 | 19:00 | Hlavní scéna | Hudební",
-          "date": "2026-11-23",
-          "time": "19:00"
-        },
         {
           "text": "5.12 | 19:00 | Hlavní scéna | Hudební",
           "date": "2026-12-05",
@@ -7941,7 +7871,7 @@
           "time": "10:30"
         }
       ],
-      "scraped_at": "2026-11-22T12:19:13.365746"
+      "scraped_at": "2026-11-29T13:02:05.363593"
     },
     {
       "title": "Lazarus",
@@ -7952,15 +7882,10 @@
       "editorial_rating": 73.0,
       "user_rating": 77.0,
       "cqi": 74.2,
-      "review_count": 193,
+      "review_count": 194,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "28.11 | 19:30 | anglicko-české titulky",
-          "date": "2026-11-28",
-          "time": "19:30"
-        },
         {
           "text": "12.12 | 19:30 | anglicko-české titulky",
           "date": "2026-12-12",
@@ -7980,9 +7905,14 @@
           "text": "18.1 | 19:30 | anglicko-české titulky",
           "date": "2027-01-18",
           "time": "19:30"
+        },
+        {
+          "text": "13.2 | 19:30 | anglicko-české titulky",
+          "date": "2027-02-13",
+          "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:14:06.335071"
+      "scraped_at": "2026-11-29T12:00:05.253372"
     },
     {
       "title": "Snímek 51",
@@ -7993,15 +7923,10 @@
       "editorial_rating": 73.0,
       "user_rating": 77.0,
       "cqi": 74.2,
-      "review_count": 68,
+      "review_count": 70,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "22.11 | 19:30 | Divadlo v Celetné",
-          "date": "2026-11-22",
-          "time": "19:30"
-        },
         {
           "text": "29.11 | 19:30 | Divadlo v Celetné",
           "date": "2026-11-29",
@@ -8018,7 +7943,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:15:15.018998"
+      "scraped_at": "2026-11-29T12:01:13.295712"
     },
     {
       "title": "Vánoce s Popelkou",
@@ -8034,7 +7959,7 @@
       "rating_confidence": "full",
       "dates": [
         {
-          "text": "8.12 | 19:00 | VYPRODÁNO",
+          "text": "8.12 | 19:00",
           "date": "2026-12-08",
           "time": "19:00"
         },
@@ -8114,7 +8039,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:37:06.068849"
+      "scraped_at": "2026-11-29T12:22:27.366654"
     },
     {
       "title": "Smiley",
@@ -8125,15 +8050,10 @@
       "editorial_rating": 73.0,
       "user_rating": 77.0,
       "cqi": 74.2,
-      "review_count": 51,
+      "review_count": 52,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "25.11 | 19:30 | Malá scéna, Na Perštýně 6, Praha 1",
-          "date": "2026-11-25",
-          "time": "19:30"
-        },
         {
           "text": "6.12 | 14:30 | Malá scéna, Na Perštýně 6, Praha 1",
           "date": "2026-12-06",
@@ -8185,7 +8105,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:38:06.612794"
+      "scraped_at": "2026-11-29T12:23:18.527994"
     },
     {
       "title": "Divoká kachna",
@@ -8216,7 +8136,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:39:48.944137"
+      "scraped_at": "2026-11-29T12:24:53.932762"
     },
     {
       "title": "Pravda",
@@ -8252,7 +8172,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:00:45.944251"
+      "scraped_at": "2026-11-29T12:43:59.464408"
     },
     {
       "title": "Zázrak (s)tvoření",
@@ -8308,7 +8228,7 @@
           "time": "17:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:47:55.850608"
+      "scraped_at": "2026-11-29T11:35:23.130148"
     },
     {
       "title": "Cabaret",
@@ -8319,15 +8239,10 @@
       "editorial_rating": 74.0,
       "user_rating": 74.0,
       "cqi": 74.0,
-      "review_count": 68,
+      "review_count": 69,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "25.11 | 19:00 | EN surtitles",
-          "date": "2026-11-25",
-          "time": "19:00"
-        },
         {
           "text": "9.12 | 19:00 | EN surtitles",
           "date": "2026-12-09",
@@ -8339,17 +8254,27 @@
           "time": "19:00"
         },
         {
-          "text": "19.1 | 19:00",
+          "text": "19.1 | 19:00 | EN surtitles",
           "date": "2027-01-19",
           "time": "19:00"
         },
         {
-          "text": "30.1 | 17:00",
+          "text": "30.1 | 17:00 | EN surtitles",
           "date": "2027-01-30",
           "time": "17:00"
+        },
+        {
+          "text": "3.2 | 19:00 | EN surtitles",
+          "date": "2027-02-03",
+          "time": "19:00"
+        },
+        {
+          "text": "17.2 | 19:00 | EN surtitles",
+          "date": "2027-02-17",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:05:05.789375"
+      "scraped_at": "2026-11-29T11:52:08.596284"
     },
     {
       "title": "Geniální přítelkyně",
@@ -8373,9 +8298,14 @@
           "text": "24.1 | 17:00 | BLÍŽÍ SE DERNIÉRA",
           "date": "2027-01-24",
           "time": "17:00"
+        },
+        {
+          "text": "28.2 | 17:00 | derniéra",
+          "date": "2027-02-28",
+          "time": "17:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:11:30.183379"
+      "scraped_at": "2026-11-29T11:57:31.913476"
     },
     {
       "title": "V Y Prodaná nevěsta",
@@ -8401,7 +8331,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:19:58.117361"
+      "scraped_at": "2026-11-29T12:06:01.788220"
     },
     {
       "title": "Z pohlavního života našeho lidu",
@@ -8417,17 +8347,12 @@
       "rating_confidence": "user_only",
       "dates": [
         {
-          "text": "26.11 | 19:00",
-          "date": "2026-11-26",
-          "time": "19:00"
-        },
-        {
           "text": "13.1 | 19:00",
           "date": "2027-01-13",
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:50:27.584991"
+      "scraped_at": "2026-11-29T12:35:29.456662"
     },
     {
       "title": "Pan Biedermann a žháři",
@@ -8453,33 +8378,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:54:56.660841"
-    },
-    {
-      "title": "Klaus Mann napsal Mefista",
-      "theater_name": "Komorní scéna Aréna",
-      "city": "Ostrava",
-      "region": "Moravskoslezský kraj",
-      "source_url": "https://www.i-divadlo.cz/divadlo/komorni-scena-arena/klaus-mann-napsal-mefista",
-      "editorial_rating": null,
-      "user_rating": 74.0,
-      "cqi": 74.0,
-      "review_count": 7,
-      "is_critic_verified": false,
-      "rating_confidence": "user_only",
-      "dates": [
-        {
-          "text": "28.11 | 12:30 | OST-RA-VAR + diskuze",
-          "date": "2026-11-28",
-          "time": "12:30"
-        },
-        {
-          "text": "16.12 | 18:30 | mimo předplatné",
-          "date": "2026-12-16",
-          "time": "18:30"
-        }
-      ],
-      "scraped_at": "2026-11-22T12:04:41.997836"
+      "scraped_at": "2026-11-29T12:38:45.558391"
     },
     {
       "title": "Jakub a jeho pán",
@@ -8510,7 +8409,7 @@
           "time": "11:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:06:13.591700"
+      "scraped_at": "2026-11-29T12:49:07.738652"
     },
     {
       "title": "Netopýr",
@@ -8541,7 +8440,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:07:00.184034"
+      "scraped_at": "2026-11-29T12:49:48.996193"
     },
     {
       "title": "Jednou hole, jednou na nože",
@@ -8567,7 +8466,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:07:37.692471"
+      "scraped_at": "2026-11-29T12:50:14.888256"
     },
     {
       "title": "Tanec v rodném domě",
@@ -8583,11 +8482,6 @@
       "rating_confidence": "full",
       "dates": [
         {
-          "text": "26.11 | 10:00 | D",
-          "date": "2026-11-26",
-          "time": "10:00"
-        },
-        {
           "text": "10.12 | 18:00 | V",
           "date": "2026-12-10",
           "time": "18:00"
@@ -8598,7 +8492,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:24:27.934080"
+      "scraped_at": "2026-11-29T13:06:32.824644"
     },
     {
       "title": "Hra, která se zvrtla",
@@ -8622,9 +8516,14 @@
           "text": "22.12 | 10:00 | zadáno",
           "date": "2026-12-22",
           "time": "10:00"
+        },
+        {
+          "text": "16.1 | 19:00",
+          "date": "2027-01-16",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:35:14.393913"
+      "scraped_at": "2026-11-29T13:16:09.517097"
     },
     {
       "title": "Konina",
@@ -8645,7 +8544,7 @@
           "time": "15:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:04:32.670587"
+      "scraped_at": "2026-11-29T11:51:01.760309"
     },
     {
       "title": "A pak usnu a vstanu",
@@ -8681,7 +8580,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:19:45.345265"
+      "scraped_at": "2026-11-29T13:01:32.001227"
     },
     {
       "title": "Zakleté dámy",
@@ -8692,7 +8591,7 @@
       "editorial_rating": 72.0,
       "user_rating": 78.0,
       "cqi": 73.8,
-      "review_count": 71,
+      "review_count": 72,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
@@ -8717,7 +8616,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:01:34.704961"
+      "scraped_at": "2026-11-29T11:46:39.632873"
     },
     {
       "title": "Pstruzi",
@@ -8768,7 +8667,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:30:01.454900"
+      "scraped_at": "2026-11-29T12:15:42.722823"
     },
     {
       "title": "Chicago",
@@ -8783,21 +8682,6 @@
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "22.11 | 16:00 | Muzikál",
-          "date": "2026-11-22",
-          "time": "16:00"
-        },
-        {
-          "text": "26.11 | 18:30 | Muzikál",
-          "date": "2026-11-26",
-          "time": "18:30"
-        },
-        {
-          "text": "27.11 | 18:30 | Muzikál",
-          "date": "2026-11-27",
-          "time": "18:30"
-        },
         {
           "text": "31.12 | 17:00 | Muzikál",
           "date": "2026-12-31",
@@ -8829,7 +8713,7 @@
           "time": "18:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:58:27.149013"
+      "scraped_at": "2026-11-29T12:42:19.263476"
     },
     {
       "title": "Six",
@@ -8840,20 +8724,10 @@
       "editorial_rating": 73.0,
       "user_rating": 75.0,
       "cqi": 73.6,
-      "review_count": 68,
+      "review_count": 69,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "28.11 | 14:00 | Divadlo Hybernia| Anglické titulky",
-          "date": "2026-11-28",
-          "time": "14:00"
-        },
-        {
-          "text": "28.11 | 18:00 | Divadlo Hybernia| Anglické titulky",
-          "date": "2026-11-28",
-          "time": "18:00"
-        },
         {
           "text": "16.12 | 19:00",
           "date": "2026-12-16",
@@ -8900,7 +8774,7 @@
           "time": "18:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:06:33.053416"
+      "scraped_at": "2026-11-29T12:49:24.124201"
     },
     {
       "title": "Šoa (Příběh Miloše Dobrého, Příběh Hany Pravdové)",
@@ -8916,11 +8790,6 @@
       "rating_confidence": "full",
       "dates": [
         {
-          "text": "24.11 | 19:00 | vyprodáno",
-          "date": "2026-11-24",
-          "time": "19:00"
-        },
-        {
           "text": "19.12 | 19:00",
           "date": "2026-12-19",
           "time": "19:00"
@@ -8929,35 +8798,14 @@
           "text": "9.1 | 19:00",
           "date": "2027-01-09",
           "time": "19:00"
-        }
-      ],
-      "scraped_at": "2026-11-22T10:57:30.745095"
-    },
-    {
-      "title": "Ošklivec",
-      "theater_name": "Činoherní klub",
-      "city": "Praha",
-      "region": "Praha",
-      "source_url": "https://www.i-divadlo.cz/divadlo/cinoherni-klub/osklivec",
-      "editorial_rating": 75.0,
-      "user_rating": 70.0,
-      "cqi": 73.5,
-      "review_count": 138,
-      "is_critic_verified": true,
-      "rating_confidence": "full",
-      "dates": [
-        {
-          "text": "23.11 | 19:30 | vyprodáno",
-          "date": "2026-11-23",
-          "time": "19:30"
         },
         {
-          "text": "12.12 | 19:30 | vyprodáno",
-          "date": "2026-12-12",
-          "time": "19:30"
+          "text": "25.2 | 19:00",
+          "date": "2027-02-25",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:59:45.648710"
+      "scraped_at": "2026-11-29T11:45:52.100719"
     },
     {
       "title": "Kati",
@@ -8978,38 +8826,69 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:00:42.491084"
+      "scraped_at": "2026-11-29T11:47:31.390235"
     },
     {
-      "title": "Anatomie sebevraždy",
-      "theater_name": "Městská divadla pražská",
+      "title": "Ošklivec",
+      "theater_name": "Činoherní klub",
       "city": "Praha",
       "region": "Praha",
-      "source_url": "https://www.i-divadlo.cz/divadlo/mestska-divadla-prazska/anatomie-sebevrazdy",
+      "source_url": "https://www.i-divadlo.cz/divadlo/cinoherni-klub/osklivec",
       "editorial_rating": 75.0,
       "user_rating": 70.0,
       "cqi": 73.5,
-      "review_count": 6,
+      "review_count": 138,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
         {
-          "text": "25.11 | 19:00 | + LEKTORSKÝ ÚVOD",
-          "date": "2026-11-25",
+          "text": "12.12 | 19:30 | vyprodáno",
+          "date": "2026-12-12",
+          "time": "19:30"
+        }
+      ],
+      "scraped_at": "2026-11-29T11:48:02.269994"
+    },
+    {
+      "title": "Zpráva o stavu manželství",
+      "theater_name": "Městská divadla pražská",
+      "city": "Praha",
+      "region": "Praha",
+      "source_url": "https://www.i-divadlo.cz/divadlo/mestska-divadla-prazska/zprava-o-stavu-manzelstvi",
+      "editorial_rating": 75.0,
+      "user_rating": 70.0,
+      "cqi": 73.5,
+      "review_count": 14,
+      "is_critic_verified": true,
+      "rating_confidence": "full",
+      "dates": [
+        {
+          "text": "21.12 | 19:00",
+          "date": "2026-12-21",
           "time": "19:00"
         },
         {
-          "text": "2.12 | 19:00 | + LEKTORSKÝ ÚVOD",
-          "date": "2026-12-02",
+          "text": "30.1 | 17:00",
+          "date": "2027-01-30",
+          "time": "17:00"
+        },
+        {
+          "text": "30.1 | 20:00",
+          "date": "2027-01-30",
+          "time": "20:00"
+        },
+        {
+          "text": "15.2 | 19:00",
+          "date": "2027-02-15",
           "time": "19:00"
         },
         {
-          "text": "21.1 | 19:00 | + LEKTORSKÝ ÚVOD",
-          "date": "2027-01-21",
+          "text": "16.2 | 19:00",
+          "date": "2027-02-16",
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:12:46.765685"
+      "scraped_at": "2026-11-29T11:58:52.327960"
     },
     {
       "title": "Bitva o Hernaniho",
@@ -9025,17 +8904,17 @@
       "rating_confidence": "full",
       "dates": [
         {
-          "text": "29.11 | 19:30 | vyprodáno",
+          "text": "29.11 | 19:30",
           "date": "2026-11-29",
           "time": "19:30"
         },
         {
-          "text": "13.12 | 19:30 | derniéra; částečně zadáno",
+          "text": "13.12 | 19:30 | derniéra; částečně zadáno; vyprodáno",
           "date": "2026-12-13",
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T10:53:38.445293"
+      "scraped_at": "2026-11-29T11:40:24.871683"
     },
     {
       "title": "Kočka na rozpálené plechové střeše",
@@ -9061,7 +8940,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:00:48.689025"
+      "scraped_at": "2026-11-29T11:47:38.146326"
     },
     {
       "title": "Krvavá svatba",
@@ -9077,7 +8956,7 @@
       "rating_confidence": "full",
       "dates": [
         {
-          "text": "2.12 | 18:30",
+          "text": "2.12 | 18:30 | Pouze 2 představení do derniéry.",
           "date": "2026-12-02",
           "time": "18:30"
         },
@@ -9087,64 +8966,7 @@
           "time": "18:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:59:21.261138"
-    },
-    {
-      "title": "Bang",
-      "theater_name": "Východočeské divadlo",
-      "city": "Pardubice",
-      "region": "Pardubický kraj",
-      "source_url": "https://www.i-divadlo.cz/divadlo/vychodoceske-divadlo/bang",
-      "editorial_rating": 70.0,
-      "user_rating": 81.0,
-      "cqi": 73.3,
-      "review_count": 14,
-      "is_critic_verified": true,
-      "rating_confidence": "full",
-      "dates": [
-        {
-          "text": "1.12 | 19:00 | B 2 + C2",
-          "date": "2026-12-01",
-          "time": "19:00"
-        },
-        {
-          "text": "20.1 | 19:00 | K 2",
-          "date": "2027-01-20",
-          "time": "19:00"
-        }
-      ],
-      "scraped_at": "2026-11-22T12:24:38.713002"
-    },
-    {
-      "title": "Pusťte Donnu k maturitě!",
-      "theater_name": "Divadlo pod Palmovkou",
-      "city": "Praha",
-      "region": "Praha",
-      "source_url": "https://www.i-divadlo.cz/divadlo/divadlo-pod-palmovkou/pustte-donnu-k-maturite",
-      "editorial_rating": 75.0,
-      "user_rating": 69.0,
-      "cqi": 73.2,
-      "review_count": 145,
-      "is_critic_verified": true,
-      "rating_confidence": "full",
-      "dates": [
-        {
-          "text": "25.11 | 19:00",
-          "date": "2026-11-25",
-          "time": "19:00"
-        },
-        {
-          "text": "21.12 | 19:00",
-          "date": "2026-12-21",
-          "time": "19:00"
-        },
-        {
-          "text": "30.1 | 19:00",
-          "date": "2027-01-30",
-          "time": "19:00"
-        }
-      ],
-      "scraped_at": "2026-11-22T11:07:50.041623"
+      "scraped_at": "2026-11-29T12:42:38.840017"
     },
     {
       "title": "Mlčení bobříků",
@@ -9175,7 +8997,33 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:08:23.781752"
+      "scraped_at": "2026-11-29T11:53:11.658797"
+    },
+    {
+      "title": "Pusťte Donnu k maturitě!",
+      "theater_name": "Divadlo pod Palmovkou",
+      "city": "Praha",
+      "region": "Praha",
+      "source_url": "https://www.i-divadlo.cz/divadlo/divadlo-pod-palmovkou/pustte-donnu-k-maturite",
+      "editorial_rating": 75.0,
+      "user_rating": 69.0,
+      "cqi": 73.2,
+      "review_count": 145,
+      "is_critic_verified": true,
+      "rating_confidence": "full",
+      "dates": [
+        {
+          "text": "21.12 | 19:00",
+          "date": "2026-12-21",
+          "time": "19:00"
+        },
+        {
+          "text": "30.1 | 19:00",
+          "date": "2027-01-30",
+          "time": "19:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T11:54:15.123179"
     },
     {
       "title": "Rok na vsi",
@@ -9211,7 +9059,7 @@
           "time": "17:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:17:41.122643"
+      "scraped_at": "2026-11-29T12:03:10.911188"
     },
     {
       "title": "Cyrano",
@@ -9226,11 +9074,6 @@
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "28.11 | 19:30 | Divadlo v Celetné",
-          "date": "2026-11-28",
-          "time": "19:30"
-        },
         {
           "text": "1.12 | 19:30 | Divadlo v Celetné",
           "date": "2026-12-01",
@@ -9262,7 +9105,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:15:56.399931"
+      "scraped_at": "2026-11-29T12:01:29.263921"
     },
     {
       "title": "Tulipánová horečka",
@@ -9331,9 +9174,19 @@
           "text": "20.4 | 19:00 | Premiérový titul; Anglické titulky",
           "date": "2027-04-20",
           "time": "19:00"
+        },
+        {
+          "text": "1.5 | 19:00 | Premiérový titul; Anglické titulky",
+          "date": "2027-05-01",
+          "time": "19:00"
+        },
+        {
+          "text": "10.5 | 19:00 | Premiérový titul; Anglické titulky",
+          "date": "2027-05-10",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:47:04.333574"
+      "scraped_at": "2026-11-29T11:33:04.985276"
     },
     {
       "title": "Rusalka",
@@ -9348,11 +9201,6 @@
       "is_critic_verified": false,
       "rating_confidence": "user_only",
       "dates": [
-        {
-          "text": "27.11 | 19:00 | Státní opera | Pro celou rodinu; Anglické titulky",
-          "date": "2026-11-27",
-          "time": "19:00"
-        },
         {
           "text": "5.12 | 18:00 | Anglické titulky; Pro celou rodinu",
           "date": "2026-12-05",
@@ -9417,9 +9265,29 @@
           "text": "11.4 | 19:00 | Anglické titulky; Pro celou rodinu",
           "date": "2027-04-11",
           "time": "19:00"
+        },
+        {
+          "text": "1.5 | 18:00 | Státní opera | Pro celou rodinu; Anglické titulky",
+          "date": "2027-05-01",
+          "time": "18:00"
+        },
+        {
+          "text": "6.5 | 19:00 | Anglické titulky; Pro celou rodinu",
+          "date": "2027-05-06",
+          "time": "19:00"
+        },
+        {
+          "text": "12.5 | 19:00 | Státní opera | Pro celou rodinu; Anglické titulky",
+          "date": "2027-05-12",
+          "time": "19:00"
+        },
+        {
+          "text": "20.5 | 19:00 | Státní opera | Pro celou rodinu; Anglické titulky",
+          "date": "2027-05-20",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:51:42.336757"
+      "scraped_at": "2026-11-29T11:38:47.898162"
     },
     {
       "title": "Arabská noc",
@@ -9440,7 +9308,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:04:16.059828"
+      "scraped_at": "2026-11-29T11:50:50.216824"
     },
     {
       "title": "Máma",
@@ -9466,7 +9334,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:08:18.400773"
+      "scraped_at": "2026-11-29T11:54:39.312694"
     },
     {
       "title": "Pět let zpět",
@@ -9507,7 +9375,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:33:39.025817"
+      "scraped_at": "2026-11-29T12:19:23.881579"
     },
     {
       "title": "Pokoušení",
@@ -9548,7 +9416,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:40:30.538172"
+      "scraped_at": "2026-11-29T12:25:23.288790"
     },
     {
       "title": "Hurvínek prodává nevěstu",
@@ -9874,7 +9742,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:41:14.127216"
+      "scraped_at": "2026-11-29T12:26:03.122908"
     },
     {
       "title": "Držím ti miesto",
@@ -9889,16 +9757,6 @@
       "is_critic_verified": false,
       "rating_confidence": "user_only",
       "dates": [
-        {
-          "text": "23.11 | 19:00",
-          "date": "2026-11-23",
-          "time": "19:00"
-        },
-        {
-          "text": "25.11 | 19:00 | změna programu (původně Satan v Goraji - derniéra)",
-          "date": "2026-11-25",
-          "time": "19:00"
-        },
         {
           "text": "12.12 | 19:00",
           "date": "2026-12-12",
@@ -9930,38 +9788,48 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:50:17.706274"
+      "scraped_at": "2026-11-29T12:34:37.750759"
     },
     {
-      "title": "Figarova svatba aneb Bláznivý den",
-      "theater_name": "Divadlo J. K. Tyla",
-      "city": "Plzeň",
-      "region": "Plzeňský kraj",
-      "source_url": "https://www.i-divadlo.cz/divadlo/divadlo-jktyla/figarova-svatba-aneb-blaznivy-den",
+      "title": "Velryba",
+      "theater_name": "Národní divadlo moravskoslezské",
+      "city": "Ostrava",
+      "region": "Moravskoslezský kraj",
+      "source_url": "https://www.i-divadlo.cz/divadlo/narodni-divadlo-moravskoslezske/velryba",
       "editorial_rating": null,
       "user_rating": 73.0,
       "cqi": 73.0,
-      "review_count": 6,
+      "review_count": 9,
       "is_critic_verified": false,
       "rating_confidence": "user_only",
       "dates": [
         {
-          "text": "20.12 | 14:00 | Zvýhodněná cena pro seniory a studenty",
-          "date": "2026-12-20",
-          "time": "14:00"
+          "text": "10.12 | 18:30 | C",
+          "date": "2026-12-10",
+          "time": "18:30"
         },
         {
-          "text": "16.1 | 19:00 | Zvýhodněná cena pro seniory a studenty; K5",
-          "date": "2027-01-16",
-          "time": "19:00"
+          "text": "19.1 | 18:30 | E",
+          "date": "2027-01-19",
+          "time": "18:30"
         },
         {
-          "text": "5.2 | 19:00 | Zvýhodněná cena pro seniory a studenty; Ležérní pátek; K4",
-          "date": "2027-02-05",
-          "time": "19:00"
+          "text": "29.1 | 18:30 | IV.",
+          "date": "2027-01-29",
+          "time": "18:30"
+        },
+        {
+          "text": "14.2 | 15:00 | N",
+          "date": "2027-02-14",
+          "time": "15:00"
+        },
+        {
+          "text": "18.3 | 18:30",
+          "date": "2027-03-18",
+          "time": "18:30"
         }
       ],
-      "scraped_at": "2026-11-22T12:06:08.299901"
+      "scraped_at": "2026-11-29T12:43:23.182904"
     },
     {
       "title": "Sestra v akci",
@@ -10037,7 +9905,38 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:07:09.321678"
+      "scraped_at": "2026-11-29T12:48:37.005596"
+    },
+    {
+      "title": "Figarova svatba aneb Bláznivý den",
+      "theater_name": "Divadlo J. K. Tyla",
+      "city": "Plzeň",
+      "region": "Plzeňský kraj",
+      "source_url": "https://www.i-divadlo.cz/divadlo/divadlo-jktyla/figarova-svatba-aneb-blaznivy-den",
+      "editorial_rating": null,
+      "user_rating": 73.0,
+      "cqi": 73.0,
+      "review_count": 6,
+      "is_critic_verified": false,
+      "rating_confidence": "user_only",
+      "dates": [
+        {
+          "text": "20.12 | 14:00 | Zvýhodněná cena pro seniory a studenty",
+          "date": "2026-12-20",
+          "time": "14:00"
+        },
+        {
+          "text": "16.1 | 19:00 | Zvýhodněná cena pro seniory a studenty; K5",
+          "date": "2027-01-16",
+          "time": "19:00"
+        },
+        {
+          "text": "5.2 | 19:00 | Zvýhodněná cena pro seniory a studenty; Ležérní pátek; K4",
+          "date": "2027-02-05",
+          "time": "19:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T12:49:04.638669"
     },
     {
       "title": "Nedotknutelní",
@@ -10058,7 +9957,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:27:07.096560"
+      "scraped_at": "2026-11-29T13:08:53.693762"
     },
     {
       "title": "U Kočičí bažiny",
@@ -10079,7 +9978,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:08:00.442091"
+      "scraped_at": "2026-11-29T11:54:22.297653"
     },
     {
       "title": "Hadry, kosti, kůže",
@@ -10095,27 +9994,32 @@
       "rating_confidence": "full",
       "dates": [
         {
-          "text": "27.11 | 19:00 | vyprodáno",
-          "date": "2026-11-27",
-          "time": "19:00"
-        },
-        {
           "text": "18.12 | 19:00 | vyprodáno",
           "date": "2026-12-18",
           "time": "19:00"
         },
         {
-          "text": "21.1 | 19:00",
+          "text": "21.1 | 19:00 | vyprodáno",
           "date": "2027-01-21",
+          "time": "19:00"
+        },
+        {
+          "text": "12.2 | 19:00",
+          "date": "2027-02-12",
           "time": "19:00"
         },
         {
           "text": "19.2 | 11:00 | Pro školy; zadáno",
           "date": "2027-02-19",
           "time": "11:00"
+        },
+        {
+          "text": "19.2 | 19:00",
+          "date": "2027-02-19",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:58:34.646450"
+      "scraped_at": "2026-11-29T11:45:34.557878"
     },
     {
       "title": "Obejmout vlny",
@@ -10171,7 +10075,33 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:07:46.402367"
+      "scraped_at": "2026-11-29T12:50:20.853842"
+    },
+    {
+      "title": "Bang",
+      "theater_name": "Východočeské divadlo",
+      "city": "Pardubice",
+      "region": "Pardubický kraj",
+      "source_url": "https://www.i-divadlo.cz/divadlo/vychodoceske-divadlo/bang",
+      "editorial_rating": 70.0,
+      "user_rating": 79.0,
+      "cqi": 72.7,
+      "review_count": 15,
+      "is_critic_verified": true,
+      "rating_confidence": "full",
+      "dates": [
+        {
+          "text": "1.12 | 19:00 | B 2 + C2",
+          "date": "2026-12-01",
+          "time": "19:00"
+        },
+        {
+          "text": "20.1 | 19:00 | K 2",
+          "date": "2027-01-20",
+          "time": "19:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T13:05:35.972294"
     },
     {
       "title": "Tulák po hvězdách",
@@ -10192,7 +10122,28 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T12:31:28.752836"
+      "scraped_at": "2026-11-29T13:12:48.588707"
+    },
+    {
+      "title": "Petr Pan",
+      "theater_name": "Městská divadla pražská",
+      "city": "Praha",
+      "region": "Praha",
+      "source_url": "https://www.i-divadlo.cz/divadlo/mestska-divadla-prazska/petr-pan",
+      "editorial_rating": 72.0,
+      "user_rating": 74.0,
+      "cqi": 72.6,
+      "review_count": 76,
+      "is_critic_verified": true,
+      "rating_confidence": "full",
+      "dates": [
+        {
+          "text": "7.2 | 14:00 | RODINNÉ PŘEDSTAVENÍ",
+          "date": "2027-02-07",
+          "time": "14:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T11:58:17.166109"
     },
     {
       "title": "The Black Rider",
@@ -10216,9 +10167,14 @@
           "text": "13.1 | 19:30 | + LEKTORSKÝ ÚVOD; anglicko-české titulky",
           "date": "2027-01-13",
           "time": "19:30"
+        },
+        {
+          "text": "9.2 | 19:30 | + LEKTORSKÝ ÚVOD; anglicko-české titulky",
+          "date": "2027-02-09",
+          "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:14:25.331984"
+      "scraped_at": "2026-11-29T12:00:27.735703"
     },
     {
       "title": "Ztížená možnost soustředění",
@@ -10233,16 +10189,6 @@
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "23.11 | 19:30 | Divadlo v Celetné",
-          "date": "2026-11-23",
-          "time": "19:30"
-        },
-        {
-          "text": "24.11 | 10:30 | Divadlo v Celetné",
-          "date": "2026-11-24",
-          "time": "10:30"
-        },
         {
           "text": "5.1 | 19:30 | Divadlo v Celetné",
           "date": "2027-01-05",
@@ -10279,7 +10225,7 @@
           "time": "21:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:18:22.271065"
+      "scraped_at": "2026-11-29T12:04:07.320643"
     },
     {
       "title": "Veselá vdova",
@@ -10295,17 +10241,12 @@
       "rating_confidence": "full",
       "dates": [
         {
-          "text": "28.11 | 19:00 | Divadlo J. K. Tyla Plzeň| Zvýhodněná cena pro seniory a studenty; Opera",
-          "date": "2026-11-28",
-          "time": "19:00"
-        },
-        {
           "text": "9.1 | 19:00 | Divadlo J. K. Tyla Plzeň| VB1; Opera",
           "date": "2027-01-09",
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:31:56.738394"
+      "scraped_at": "2026-11-29T12:17:29.106240"
     },
     {
       "title": "R/Evoluce",
@@ -10336,7 +10277,7 @@
           "time": "17:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:41:44.895040"
+      "scraped_at": "2026-11-29T12:26:34.315513"
     },
     {
       "title": "Nie sme doma",
@@ -10372,7 +10313,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:51:36.354328"
+      "scraped_at": "2026-11-29T12:35:24.794642"
     },
     {
       "title": "Elisabeth",
@@ -10387,11 +10328,6 @@
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "28.11 | 18:30 | Muzikál",
-          "date": "2026-11-28",
-          "time": "18:30"
-        },
         {
           "text": "29.11 | 16:00 | Muzikál",
           "date": "2026-11-29",
@@ -10443,7 +10379,7 @@
           "time": "16:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:59:07.555563"
+      "scraped_at": "2026-11-29T12:41:50.159933"
     },
     {
       "title": "Podoba věcí",
@@ -10474,7 +10410,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:00:42.449800"
+      "scraped_at": "2026-11-29T12:43:54.028973"
     },
     {
       "title": "Veselá vdova",
@@ -10490,17 +10426,12 @@
       "rating_confidence": "full",
       "dates": [
         {
-          "text": "28.11 | 19:00 | Zvýhodněná cena pro seniory a studenty; Opera",
-          "date": "2026-11-28",
-          "time": "19:00"
-        },
-        {
           "text": "9.1 | 19:00 | VB1; Opera",
           "date": "2027-01-09",
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:07:12.756778"
+      "scraped_at": "2026-11-29T12:50:02.242668"
     },
     {
       "title": "Uvnitř banánu",
@@ -10521,7 +10452,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:03:57.986824"
+      "scraped_at": "2026-11-29T11:50:34.048703"
     },
     {
       "title": "Hra, která se zvrtla",
@@ -10557,6 +10488,11 @@
           "time": "19:00"
         },
         {
+          "text": "11.2 | 19:00",
+          "date": "2027-02-11",
+          "time": "19:00"
+        },
+        {
           "text": "18.2 | 19:00",
           "date": "2027-02-18",
           "time": "19:00"
@@ -10567,7 +10503,63 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:05:46.717022"
+      "scraped_at": "2026-11-29T11:52:15.025739"
+    },
+    {
+      "title": "Krásná vzpomínka",
+      "theater_name": "Divadlo Ungelt",
+      "city": "Praha",
+      "region": "Praha",
+      "source_url": "https://www.i-divadlo.cz/divadlo/divadlo-ungelt/krasna-vzpominka",
+      "editorial_rating": 72.0,
+      "user_rating": 73.0,
+      "cqi": 72.3,
+      "review_count": 40,
+      "is_critic_verified": true,
+      "rating_confidence": "full",
+      "dates": [
+        {
+          "text": "30.12 | 18:00 | Vyprodáno",
+          "date": "2026-12-30",
+          "time": "18:00"
+        },
+        {
+          "text": "11.1 | 19:00 | Předplatné DU-3, lze zakoupit pouze jako součást předplatného",
+          "date": "2027-01-11",
+          "time": "19:00"
+        },
+        {
+          "text": "8.3 | 19:00 | Východočeské divadlo Pardubice| Městské divadlo",
+          "date": "2027-03-08",
+          "time": "19:00"
+        },
+        {
+          "text": "21.3 | 14:00",
+          "date": "2027-03-21",
+          "time": "14:00"
+        },
+        {
+          "text": "13.4 | 19:00",
+          "date": "2027-04-13",
+          "time": "19:00"
+        },
+        {
+          "text": "31.5 | 19:00",
+          "date": "2027-05-31",
+          "time": "19:00"
+        },
+        {
+          "text": "9.6 | 19:00",
+          "date": "2027-06-09",
+          "time": "19:00"
+        },
+        {
+          "text": "10.6 | 19:00",
+          "date": "2027-06-10",
+          "time": "19:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T12:15:28.217399"
     },
     {
       "title": "Skořápka",
@@ -10583,17 +10575,7 @@
       "rating_confidence": "full",
       "dates": [
         {
-          "text": "23.11 | 19:00 | Vyprodáno",
-          "date": "2026-11-23",
-          "time": "19:00"
-        },
-        {
-          "text": "24.11 | 19:00 | Vyprodáno",
-          "date": "2026-11-24",
-          "time": "19:00"
-        },
-        {
-          "text": "29.1 | 19:00",
+          "text": "29.1 | 19:00 | Vyprodáno",
           "date": "2027-01-29",
           "time": "19:00"
         },
@@ -10623,58 +10605,7 @@
           "time": "20:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:28:44.569401"
-    },
-    {
-      "title": "Krásná vzpomínka",
-      "theater_name": "Divadlo Ungelt",
-      "city": "Praha",
-      "region": "Praha",
-      "source_url": "https://www.i-divadlo.cz/divadlo/divadlo-ungelt/krasna-vzpominka",
-      "editorial_rating": 72.0,
-      "user_rating": 73.0,
-      "cqi": 72.3,
-      "review_count": 39,
-      "is_critic_verified": true,
-      "rating_confidence": "full",
-      "dates": [
-        {
-          "text": "30.12 | 18:00 | Vyprodáno",
-          "date": "2026-12-30",
-          "time": "18:00"
-        },
-        {
-          "text": "11.1 | 19:00 | Předplatné DU-3, lze zakoupit pouze jako součást předplatného",
-          "date": "2027-01-11",
-          "time": "19:00"
-        },
-        {
-          "text": "21.3 | 14:00",
-          "date": "2027-03-21",
-          "time": "14:00"
-        },
-        {
-          "text": "13.4 | 19:00",
-          "date": "2027-04-13",
-          "time": "19:00"
-        },
-        {
-          "text": "31.5 | 19:00",
-          "date": "2027-05-31",
-          "time": "19:00"
-        },
-        {
-          "text": "9.6 | 19:00",
-          "date": "2027-06-09",
-          "time": "19:00"
-        },
-        {
-          "text": "10.6 | 19:00",
-          "date": "2027-06-10",
-          "time": "19:00"
-        }
-      ],
-      "scraped_at": "2026-11-22T11:29:38.490757"
+      "scraped_at": "2026-11-29T12:15:54.190920"
     },
     {
       "title": "Něžná je noc",
@@ -10715,7 +10646,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:17:10.830217"
+      "scraped_at": "2026-11-29T12:02:48.476139"
     },
     {
       "title": "Příběh ze zoo",
@@ -10741,12 +10672,12 @@
           "time": "18:00"
         },
         {
-          "text": "12.1 | 19:00",
+          "text": "12.1 | 19:00 | Vyprodáno",
           "date": "2027-01-12",
           "time": "19:00"
         },
         {
-          "text": "13.1 | 19:00",
+          "text": "13.1 | 19:00 | Vyprodáno",
           "date": "2027-01-13",
           "time": "19:00"
         },
@@ -10786,53 +10717,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:29:55.749111"
-    },
-    {
-      "title": "Zpráva o stavu manželství",
-      "theater_name": "Městská divadla pražská",
-      "city": "Praha",
-      "region": "Praha",
-      "source_url": "https://www.i-divadlo.cz/divadlo/mestska-divadla-prazska/zprava-o-stavu-manzelstvi",
-      "editorial_rating": 73.0,
-      "user_rating": 70.0,
-      "cqi": 72.1,
-      "review_count": 13,
-      "is_critic_verified": true,
-      "rating_confidence": "full",
-      "dates": [
-        {
-          "text": "23.11 | 19:00",
-          "date": "2026-11-23",
-          "time": "19:00"
-        },
-        {
-          "text": "24.11 | 19:00",
-          "date": "2026-11-24",
-          "time": "19:00"
-        },
-        {
-          "text": "27.11 | 19:00",
-          "date": "2026-11-27",
-          "time": "19:00"
-        },
-        {
-          "text": "21.12 | 19:00",
-          "date": "2026-12-21",
-          "time": "19:00"
-        },
-        {
-          "text": "30.1 | 17:00",
-          "date": "2027-01-30",
-          "time": "17:00"
-        },
-        {
-          "text": "30.1 | 20:00",
-          "date": "2027-01-30",
-          "time": "20:00"
-        }
-      ],
-      "scraped_at": "2026-11-22T11:12:43.200621"
+      "scraped_at": "2026-11-29T12:15:36.780062"
     },
     {
       "title": "Milostné dopisy",
@@ -10893,7 +10778,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:37:27.804269"
+      "scraped_at": "2026-11-29T12:22:47.852832"
     },
     {
       "title": "Velká bankovní loupež",
@@ -10914,7 +10799,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:24:32.902252"
+      "scraped_at": "2026-11-29T13:06:35.851861"
     },
     {
       "title": "Baťman",
@@ -10932,6 +10817,11 @@
         {
           "text": "30.11 | 19:00",
           "date": "2026-11-30",
+          "time": "19:00"
+        },
+        {
+          "text": "3.12 | 19:00",
+          "date": "2026-12-03",
           "time": "19:00"
         },
         {
@@ -10970,7 +10860,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:09:36.830205"
+      "scraped_at": "2026-11-29T11:55:34.885597"
     },
     {
       "title": "Veselá vdova",
@@ -11001,53 +10891,38 @@
           "time": "17:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:42:11.773990"
+      "scraped_at": "2026-11-29T12:26:57.968801"
     },
     {
-      "title": "Idiot",
-      "theater_name": "Národní divadlo moravskoslezské",
+      "title": "Návštěva staré dámy",
+      "theater_name": "Komorní scéna Aréna",
       "city": "Ostrava",
       "region": "Moravskoslezský kraj",
-      "source_url": "https://www.i-divadlo.cz/divadlo/narodni-divadlo-moravskoslezske/idiot",
+      "source_url": "https://www.i-divadlo.cz/divadlo/komorni-scena-arena/navsteva-stare-damy",
       "editorial_rating": null,
       "user_rating": 72.0,
       "cqi": 72.0,
-      "review_count": 6,
+      "review_count": 14,
       "is_critic_verified": false,
       "rating_confidence": "user_only",
       "dates": [
         {
-          "text": "27.11 | 18:30",
-          "date": "2026-11-27",
+          "text": "7.12 | 18:30 | mimo předplatné",
+          "date": "2026-12-07",
           "time": "18:30"
         },
         {
-          "text": "11.12 | 18:30",
-          "date": "2026-12-11",
+          "text": "18.1 | 18:30 | mimo předplatné",
+          "date": "2027-01-18",
           "time": "18:30"
         },
         {
-          "text": "27.1 | 18:30",
+          "text": "27.1 | 11:00 | pro školy",
           "date": "2027-01-27",
-          "time": "18:30"
-        },
-        {
-          "text": "5.2 | 18:30",
-          "date": "2027-02-05",
-          "time": "18:30"
-        },
-        {
-          "text": "17.2 | 18:30 | F",
-          "date": "2027-02-17",
-          "time": "18:30"
-        },
-        {
-          "text": "20.3 | 18:30",
-          "date": "2027-03-20",
-          "time": "18:30"
+          "time": "11:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:59:53.128405"
+      "scraped_at": "2026-11-29T12:47:41.512607"
     },
     {
       "title": "S Caroline v kuchyni",
@@ -11063,7 +10938,7 @@
       "rating_confidence": "user_only",
       "dates": [
         {
-          "text": "3.12 | 19:00 | Hlavní scéna | Komedie; 15+",
+          "text": "3.12 | 19:00 | Hlavní scéna | Komedie; 15+; Black Friday; Black Friday: sleva 50 % s kódem BLACK26. Platí jen 27.–29. 11. 2026 do neděle 23:59. V nákupním košíku u každé vstupenky klikněte na „vyberte si slevu“ a zadejte BLACK26.",
           "date": "2026-12-03",
           "time": "19:00"
         },
@@ -11078,7 +10953,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:20:20.403516"
+      "scraped_at": "2026-11-29T13:01:51.491743"
     },
     {
       "title": "Farářův konec",
@@ -11089,7 +10964,7 @@
       "editorial_rating": 70.0,
       "user_rating": 76.0,
       "cqi": 71.8,
-      "review_count": 64,
+      "review_count": 65,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
@@ -11147,9 +11022,24 @@
           "text": "28.4 | 19:00 | Anglické titulky",
           "date": "2027-04-28",
           "time": "19:00"
+        },
+        {
+          "text": "24.5 | 19:00 | Anglické titulky",
+          "date": "2027-05-24",
+          "time": "19:00"
+        },
+        {
+          "text": "26.5 | 19:00 | Anglické titulky",
+          "date": "2027-05-26",
+          "time": "19:00"
+        },
+        {
+          "text": "29.5 | 17:00 | Anglické titulky",
+          "date": "2027-05-29",
+          "time": "17:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:45:51.393250"
+      "scraped_at": "2026-11-29T11:33:32.546466"
     },
     {
       "title": "Wernisch",
@@ -11200,12 +11090,17 @@
           "time": "19:30"
         },
         {
+          "text": "24.5 | 19:30 | La Fabrika | Anglické titulky",
+          "date": "2027-05-24",
+          "time": "19:30"
+        },
+        {
           "text": "25.5 | 19:30 | La Fabrika | Anglické titulky",
           "date": "2027-05-25",
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T10:47:51.581485"
+      "scraped_at": "2026-11-29T11:35:18.184977"
     },
     {
       "title": "Dějiny násilí",
@@ -11224,9 +11119,19 @@
           "text": "14.12 | 19:00 | vyprodáno",
           "date": "2026-12-14",
           "time": "19:00"
+        },
+        {
+          "text": "15.2 | 19:00 | vyprodáno",
+          "date": "2027-02-15",
+          "time": "19:00"
+        },
+        {
+          "text": "23.2 | 19:00 | Česká Lípa; zájezd",
+          "date": "2027-02-23",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:58:23.317340"
+      "scraped_at": "2026-11-29T11:45:22.884036"
     },
     {
       "title": "Mrzák inishmaanský",
@@ -11252,7 +11157,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:17:03.924889"
+      "scraped_at": "2026-11-29T12:02:43.015448"
     },
     {
       "title": "Do nebes!",
@@ -11273,7 +11178,7 @@
           "time": "18:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:23:51.415290"
+      "scraped_at": "2026-11-29T13:06:07.432703"
     },
     {
       "title": "Linda Vista",
@@ -11304,7 +11209,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:00:53.153024"
+      "scraped_at": "2026-11-29T11:47:47.853968"
     },
     {
       "title": "Valérie a týden divů",
@@ -11348,9 +11253,14 @@
           "text": "13.3 | 19:00 | Stavovské divadlo | Anglické titulky",
           "date": "2027-03-13",
           "time": "19:00"
+        },
+        {
+          "text": "22.5 | 17:00 | Stavovské divadlo | Derniéra; Anglické titulky",
+          "date": "2027-05-22",
+          "time": "17:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:47:47.272983"
+      "scraped_at": "2026-11-29T11:33:13.810860"
     },
     {
       "title": "Naprostí cizinci",
@@ -11381,7 +11291,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:10:14.103372"
+      "scraped_at": "2026-11-29T11:55:43.770062"
     },
     {
       "title": "Ofélie OnlyFans",
@@ -11405,9 +11315,14 @@
           "text": "9.1 | 19:30 | + LEKTORSKÝ ÚVOD; anglické titulky",
           "date": "2027-01-09",
           "time": "19:30"
+        },
+        {
+          "text": "12.2 | 19:30 | ANGLICKÉ TITULKY",
+          "date": "2027-02-12",
+          "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:14:11.979287"
+      "scraped_at": "2026-11-29T12:00:09.947103"
     },
     {
       "title": "Lebka z Connemary",
@@ -11468,7 +11383,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:16:54.650038"
+      "scraped_at": "2026-11-29T12:02:33.829676"
     },
     {
       "title": "Upokojenkyně",
@@ -11483,11 +11398,6 @@
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "26.11 | 19:30",
-          "date": "2026-11-26",
-          "time": "19:30"
-        },
         {
           "text": "14.12 | 19:30",
           "date": "2026-12-14",
@@ -11504,7 +11414,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:19:11.076663"
+      "scraped_at": "2026-11-29T12:05:56.064754"
     },
     {
       "title": "Obraz",
@@ -11519,11 +11429,6 @@
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "28.11 | 19:00 | divadlo Reduta",
-          "date": "2026-11-28",
-          "time": "19:00"
-        },
         {
           "text": "10.12 | 19:00 | divadlo Reduta | Zadané představení pro firmu",
           "date": "2026-12-10",
@@ -11550,7 +11455,7 @@
           "time": "17:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:41:38.599040"
+      "scraped_at": "2026-11-29T12:26:28.505135"
     },
     {
       "title": "Arabela",
@@ -11591,7 +11496,7 @@
           "time": "14:30"
         }
       ],
-      "scraped_at": "2026-11-22T12:19:49.671490"
+      "scraped_at": "2026-11-29T13:01:58.236105"
     },
     {
       "title": "Nora (Domeček pro panenky)",
@@ -11602,12 +11507,12 @@
       "editorial_rating": 72.0,
       "user_rating": 70.0,
       "cqi": 71.4,
-      "review_count": 168,
+      "review_count": 169,
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
         {
-          "text": "7.12 | 19:00",
+          "text": "7.12 | 19:00 | 10 let od premiéry",
           "date": "2026-12-07",
           "time": "19:00"
         },
@@ -11617,7 +11522,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:07:31.483493"
+      "scraped_at": "2026-11-29T11:53:57.874424"
     },
     {
       "title": "Honzlová",
@@ -11641,9 +11546,14 @@
           "text": "6.1 | 19:00",
           "date": "2027-01-06",
           "time": "19:00"
+        },
+        {
+          "text": "14.2 | 18:00",
+          "date": "2027-02-14",
+          "time": "18:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:13:03.706507"
+      "scraped_at": "2026-11-29T11:59:11.928763"
     },
     {
       "title": "Dávno, dávno již tomu (Zpráva o pohřbívání v Čechách)",
@@ -11662,9 +11572,14 @@
           "text": "18.12 | 19:00",
           "date": "2026-12-18",
           "time": "19:00"
+        },
+        {
+          "text": "21.1 | 10:00",
+          "date": "2027-01-21",
+          "time": "10:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:35:36.773796"
+      "scraped_at": "2026-11-29T13:16:42.585068"
     },
     {
       "title": "Poe",
@@ -11703,9 +11618,14 @@
           "text": "7.3 | 17:00 | Stavovské divadlo | Anglické titulky; Doprovodný program ND+; Dětský divadelní klub",
           "date": "2027-03-07",
           "time": "17:00"
+        },
+        {
+          "text": "31.5 | 19:00 | Stavovské divadlo | Anglické titulky",
+          "date": "2027-05-31",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:47:37.022427"
+      "scraped_at": "2026-11-29T11:35:08.991763"
     },
     {
       "title": "Dotknout se prázdna",
@@ -11741,7 +11661,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:11:23.615221"
+      "scraped_at": "2026-11-29T11:57:26.847531"
     },
     {
       "title": "Jak starý je Měsíc",
@@ -11779,6 +11699,11 @@
         {
           "text": "15.1 | 19:00 | Vyprodáno",
           "date": "2027-01-15",
+          "time": "19:00"
+        },
+        {
+          "text": "18.1 | 19:00 | Východočeské divadlo Pardubice| Městské divadlo",
+          "date": "2027-01-18",
           "time": "19:00"
         },
         {
@@ -11852,7 +11777,7 @@
           "time": "20:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:29:33.991316"
+      "scraped_at": "2026-11-29T12:14:26.496541"
     },
     {
       "title": "Rebelové",
@@ -11888,7 +11813,7 @@
           "time": "15:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:31:44.554522"
+      "scraped_at": "2026-11-29T12:17:25.674143"
     },
     {
       "title": "Pravda",
@@ -11924,7 +11849,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:07:03.792564"
+      "scraped_at": "2026-11-29T12:49:52.456266"
     },
     {
       "title": "Portrét dámy",
@@ -11940,17 +11865,12 @@
       "rating_confidence": "full",
       "dates": [
         {
-          "text": "25.11 | 19:00 | Hlavní scéna | Drama; Literární adaptace; 15+",
-          "date": "2026-11-25",
-          "time": "19:00"
-        },
-        {
           "text": "16.12 | 10:30 | Hlavní scéna | Drama; Literární adaptace; 15+; Dopolední představení; Po představení beseda s herci",
           "date": "2026-12-16",
           "time": "10:30"
         },
         {
-          "text": "18.12 | 19:00 | Hlavní scéna | Drama; Literární adaptace; 15+",
+          "text": "18.12 | 19:00 | Hlavní scéna | Drama; Literární adaptace; 15+; Black Friday; Black Friday: sleva 50 % s kódem BLACK26. Platí jen 27.–29. 11. 2026 do neděle 23:59. V nákupním košíku u každé vstupenky klikněte na „vyberte si slevu“ a zadejte BLACK26.",
           "date": "2026-12-18",
           "time": "19:00"
         },
@@ -11960,12 +11880,12 @@
           "time": "19:00"
         },
         {
-          "text": "15.1 | 10:00 | Hlavní scéna | Drama; Literární adaptace; 15+; Dopolední představení; Volné sezení",
+          "text": "15.1 | 10:00 | Hlavní scéna | Drama; Literární adaptace; 15+; Dopolední představení; Volné sezení; Po představení beseda s herci",
           "date": "2027-01-15",
           "time": "10:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:19:34.705451"
+      "scraped_at": "2026-11-29T13:02:20.989774"
     },
     {
       "title": "Mladý Frankenstein",
@@ -12004,9 +11924,14 @@
           "text": "13.1 | 17:00 | Zadáno",
           "date": "2027-01-13",
           "time": "17:00"
+        },
+        {
+          "text": "4.2 | 18:00",
+          "date": "2027-02-04",
+          "time": "18:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:24:16.141084"
+      "scraped_at": "2026-11-29T13:05:40.325785"
     },
     {
       "title": "Faustiáda aneb Nanebevzetí doktora Fausta",
@@ -12027,7 +11952,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:19:19.467898"
+      "scraped_at": "2026-11-29T12:05:10.203212"
     },
     {
       "title": "Dracula",
@@ -12042,11 +11967,6 @@
       "is_critic_verified": false,
       "rating_confidence": "user_only",
       "dates": [
-        {
-          "text": "22.11 | 15:00",
-          "date": "2026-11-22",
-          "time": "15:00"
-        },
         {
           "text": "10.2 | 19:00",
           "date": "2027-02-10",
@@ -12108,7 +12028,7 @@
           "time": "15:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:31:06.410080"
+      "scraped_at": "2026-11-29T12:17:07.170926"
     },
     {
       "title": "Krásná Anne-Marie",
@@ -12139,7 +12059,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:42:03.707181"
+      "scraped_at": "2026-11-29T12:26:48.466216"
     },
     {
       "title": "Věřit v šelmy",
@@ -12160,33 +12080,33 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:55:30.517758"
+      "scraped_at": "2026-11-29T12:39:14.912871"
     },
     {
-      "title": "Návštěva staré dámy",
+      "title": "Klaus Mann napsal Mefista",
       "theater_name": "Komorní scéna Aréna",
       "city": "Ostrava",
       "region": "Moravskoslezský kraj",
-      "source_url": "https://www.i-divadlo.cz/divadlo/komorni-scena-arena/navsteva-stare-damy",
+      "source_url": "https://www.i-divadlo.cz/divadlo/komorni-scena-arena/klaus-mann-napsal-mefista",
       "editorial_rating": null,
       "user_rating": 71.0,
       "cqi": 71.0,
-      "review_count": 10,
+      "review_count": 8,
       "is_critic_verified": false,
       "rating_confidence": "user_only",
       "dates": [
         {
-          "text": "26.11 | 15:00 | OST-RA-VAR",
-          "date": "2026-11-26",
-          "time": "15:00"
+          "text": "16.12 | 18:30 | mimo předplatné",
+          "date": "2026-12-16",
+          "time": "18:30"
         },
         {
-          "text": "7.12 | 18:30 | mimo předplatné",
-          "date": "2026-12-07",
+          "text": "29.1 | 18:30 | mimo předplatné",
+          "date": "2027-01-29",
           "time": "18:30"
         }
       ],
-      "scraped_at": "2026-11-22T12:04:47.498702"
+      "scraped_at": "2026-11-29T12:47:38.423218"
     },
     {
       "title": "Bar",
@@ -12212,7 +12132,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:02:42.338240"
+      "scraped_at": "2026-11-29T11:48:57.995226"
     },
     {
       "title": "Ostře sledované vlaky",
@@ -12253,7 +12173,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:07:38.130246"
+      "scraped_at": "2026-11-29T11:54:03.726664"
     },
     {
       "title": "Příliš krátká telomera",
@@ -12284,7 +12204,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:08:34.334491"
+      "scraped_at": "2026-11-29T11:54:49.051266"
     },
     {
       "title": "Vánoce u Čapků aneb Jak Karel a Olinka vařilidortcukroví",
@@ -12405,7 +12325,7 @@
           "time": "15:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:13:42.868695"
+      "scraped_at": "2026-11-29T11:57:02.182606"
     },
     {
       "title": "Donaha! (Hole dupy)",
@@ -12420,11 +12340,6 @@
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "24.11 | 18:30",
-          "date": "2026-11-24",
-          "time": "18:30"
-        },
         {
           "text": "6.12 | 16:00",
           "date": "2026-12-06",
@@ -12461,7 +12376,38 @@
           "time": "18:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:58:42.977914"
+      "scraped_at": "2026-11-29T12:42:23.409951"
+    },
+    {
+      "title": "Dogville",
+      "theater_name": "Divadlo J. K. Tyla",
+      "city": "Plzeň",
+      "region": "Plzeňský kraj",
+      "source_url": "https://www.i-divadlo.cz/divadlo/divadlo-jktyla/dogville",
+      "editorial_rating": 70.0,
+      "user_rating": 73.0,
+      "cqi": 70.9,
+      "review_count": 7,
+      "is_critic_verified": true,
+      "rating_confidence": "full",
+      "dates": [
+        {
+          "text": "14.1 | 19:00 | K3",
+          "date": "2027-01-14",
+          "time": "19:00"
+        },
+        {
+          "text": "27.1 | 19:00 | K2",
+          "date": "2027-01-27",
+          "time": "19:00"
+        },
+        {
+          "text": "13.2 | 19:00 | Zvýhodněná cena pro seniory a studenty; VB4",
+          "date": "2027-02-13",
+          "time": "19:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T12:49:01.100146"
     },
     {
       "title": "Splašené nůžky",
@@ -12487,7 +12433,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:27:27.780298"
+      "scraped_at": "2026-11-29T13:09:08.746214"
     },
     {
       "title": "Výstřely na Broadwayi",
@@ -12528,7 +12474,7 @@
           "time": "17:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:33:05.517860"
+      "scraped_at": "2026-11-29T13:14:29.548148"
     },
     {
       "title": "Encyklopedie akčního filmu",
@@ -12549,7 +12495,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:07:10.996285"
+      "scraped_at": "2026-11-29T11:53:42.757493"
     },
     {
       "title": "Anděl Páně",
@@ -12685,73 +12631,7 @@
           "time": "15:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:31:23.049041"
-    },
-    {
-      "title": "Heda Gablerová",
-      "theater_name": "Národní divadlo",
-      "city": "Praha",
-      "region": "Praha",
-      "source_url": "https://www.i-divadlo.cz/divadlo/narodni-divadlo/heda-gablerova",
-      "editorial_rating": 70.0,
-      "user_rating": 72.0,
-      "cqi": 70.6,
-      "review_count": 40,
-      "is_critic_verified": true,
-      "rating_confidence": "full",
-      "dates": [
-        {
-          "text": "8.12 | 19:00 | Anglické titulky",
-          "date": "2026-12-08",
-          "time": "19:00"
-        },
-        {
-          "text": "9.12 | 19:00 | Anglické titulky",
-          "date": "2026-12-09",
-          "time": "19:00"
-        },
-        {
-          "text": "9.1 | 19:00 | Anglické titulky",
-          "date": "2027-01-09",
-          "time": "19:00"
-        },
-        {
-          "text": "28.1 | 19:00 | Anglické titulky",
-          "date": "2027-01-28",
-          "time": "19:00"
-        },
-        {
-          "text": "2.2 | 19:00 | Anglické titulky",
-          "date": "2027-02-02",
-          "time": "19:00"
-        },
-        {
-          "text": "3.2 | 19:00 | Anglické titulky",
-          "date": "2027-02-03",
-          "time": "19:00"
-        },
-        {
-          "text": "16.3 | 19:00 | Anglické titulky",
-          "date": "2027-03-16",
-          "time": "19:00"
-        },
-        {
-          "text": "17.3 | 19:00 | Anglické titulky",
-          "date": "2027-03-17",
-          "time": "19:00"
-        },
-        {
-          "text": "15.4 | 19:00 | Anglické titulky",
-          "date": "2027-04-15",
-          "time": "19:00"
-        },
-        {
-          "text": "16.4 | 19:00 | Anglické titulky",
-          "date": "2027-04-16",
-          "time": "19:00"
-        }
-      ],
-      "scraped_at": "2026-11-22T10:46:49.361558"
+      "scraped_at": "2026-11-29T12:16:56.182186"
     },
     {
       "title": "Štyrský/Toyen/Heisler",
@@ -12767,11 +12647,6 @@
       "rating_confidence": "full",
       "dates": [
         {
-          "text": "28.11 | 19:00",
-          "date": "2026-11-28",
-          "time": "19:00"
-        },
-        {
           "text": "21.12 | 19:00",
           "date": "2026-12-21",
           "time": "19:00"
@@ -12780,9 +12655,19 @@
           "text": "23.1 | 19:00",
           "date": "2027-01-23",
           "time": "19:00"
+        },
+        {
+          "text": "22.2 | 19:00",
+          "date": "2027-02-22",
+          "time": "19:00"
+        },
+        {
+          "text": "27.2 | 19:00",
+          "date": "2027-02-27",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T10:58:57.427916"
+      "scraped_at": "2026-11-29T11:45:58.182617"
     },
     {
       "title": "Bílá nemoc",
@@ -12816,9 +12701,19 @@
           "text": "26.1 | 19:00 | zadané představení",
           "date": "2027-01-26",
           "time": "19:00"
+        },
+        {
+          "text": "5.2 | 19:00",
+          "date": "2027-02-05",
+          "time": "19:00"
+        },
+        {
+          "text": "12.2 | 19:00 | ANGLICKÉ TITULKY",
+          "date": "2027-02-12",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:11:17.916372"
+      "scraped_at": "2026-11-29T11:57:21.262179"
     },
     {
       "title": "Kodaň",
@@ -12833,11 +12728,6 @@
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "27.11 | 19:30 | Klubovna (v Jindřišské)",
-          "date": "2026-11-27",
-          "time": "19:30"
-        },
         {
           "text": "7.12 | 19:30 | Klubovna (v Jindřišské)",
           "date": "2026-12-07",
@@ -12859,7 +12749,7 @@
           "time": "17:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:16:40.666042"
+      "scraped_at": "2026-11-29T12:02:14.967564"
     },
     {
       "title": "Indián v ohrožení",
@@ -12885,7 +12775,7 @@
           "time": "17:30"
         }
       ],
-      "scraped_at": "2026-11-22T11:54:35.596525"
+      "scraped_at": "2026-11-29T12:38:06.427198"
     },
     {
       "title": "Café Groll",
@@ -12911,7 +12801,53 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:30:08.171806"
+      "scraped_at": "2026-11-29T13:11:49.098586"
+    },
+    {
+      "title": "Komedianti / Sedlák kavalír",
+      "theater_name": "Národní divadlo",
+      "city": "Praha",
+      "region": "Praha",
+      "source_url": "https://www.i-divadlo.cz/divadlo/narodni-divadlo/komedianti-sedlak-kavalir",
+      "editorial_rating": 60.0,
+      "user_rating": 95.0,
+      "cqi": 70.5,
+      "review_count": 2,
+      "is_critic_verified": true,
+      "rating_confidence": "full",
+      "dates": [
+        {
+          "text": "30.4 | 19:00 | Anglické titulky",
+          "date": "2027-04-30",
+          "time": "19:00"
+        },
+        {
+          "text": "2.5 | 18:00 | Anglické titulky",
+          "date": "2027-05-02",
+          "time": "18:00"
+        },
+        {
+          "text": "6.5 | 19:00 | Anglické titulky",
+          "date": "2027-05-06",
+          "time": "19:00"
+        },
+        {
+          "text": "13.5 | 19:00 | Anglické titulky",
+          "date": "2027-05-13",
+          "time": "19:00"
+        },
+        {
+          "text": "30.5 | 19:00 | Anglické titulky",
+          "date": "2027-05-30",
+          "time": "19:00"
+        },
+        {
+          "text": "13.6 | 19:00 | Anglické titulky",
+          "date": "2027-06-13",
+          "time": "19:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T11:37:41.954956"
     },
     {
       "title": "Společně",
@@ -12926,11 +12862,6 @@
       "is_critic_verified": true,
       "rating_confidence": "full",
       "dates": [
-        {
-          "text": "26.11 | 19:00 | Vyprodáno",
-          "date": "2026-11-26",
-          "time": "19:00"
-        },
         {
           "text": "2.12 | 19:00 | Předplatné DU-2; Nedostupné",
           "date": "2026-12-02",
@@ -13032,7 +12963,78 @@
           "time": "20:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:30:09.840019"
+      "scraped_at": "2026-11-29T12:15:59.700224"
+    },
+    {
+      "title": "Heda Gablerová",
+      "theater_name": "Národní divadlo",
+      "city": "Praha",
+      "region": "Praha",
+      "source_url": "https://www.i-divadlo.cz/divadlo/narodni-divadlo/heda-gablerova",
+      "editorial_rating": 70.0,
+      "user_rating": 71.0,
+      "cqi": 70.3,
+      "review_count": 41,
+      "is_critic_verified": true,
+      "rating_confidence": "full",
+      "dates": [
+        {
+          "text": "8.12 | 19:00 | Anglické titulky",
+          "date": "2026-12-08",
+          "time": "19:00"
+        },
+        {
+          "text": "9.12 | 19:00 | Anglické titulky",
+          "date": "2026-12-09",
+          "time": "19:00"
+        },
+        {
+          "text": "9.1 | 19:00 | Anglické titulky",
+          "date": "2027-01-09",
+          "time": "19:00"
+        },
+        {
+          "text": "28.1 | 19:00 | Anglické titulky",
+          "date": "2027-01-28",
+          "time": "19:00"
+        },
+        {
+          "text": "2.2 | 19:00 | Anglické titulky",
+          "date": "2027-02-02",
+          "time": "19:00"
+        },
+        {
+          "text": "3.2 | 19:00 | Anglické titulky",
+          "date": "2027-02-03",
+          "time": "19:00"
+        },
+        {
+          "text": "16.3 | 19:00 | Anglické titulky",
+          "date": "2027-03-16",
+          "time": "19:00"
+        },
+        {
+          "text": "17.3 | 19:00 | Anglické titulky",
+          "date": "2027-03-17",
+          "time": "19:00"
+        },
+        {
+          "text": "15.4 | 19:00 | Anglické titulky",
+          "date": "2027-04-15",
+          "time": "19:00"
+        },
+        {
+          "text": "16.4 | 19:00 | Anglické titulky",
+          "date": "2027-04-16",
+          "time": "19:00"
+        },
+        {
+          "text": "28.5 | 19:00 | Anglické titulky",
+          "date": "2027-05-28",
+          "time": "19:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T11:34:23.672478"
     },
     {
       "title": "Ztratili jsme Stalina",
@@ -13053,7 +13055,7 @@
           "time": "19:30"
         }
       ],
-      "scraped_at": "2026-11-22T10:54:46.986910"
+      "scraped_at": "2026-11-29T11:42:03.461333"
     },
     {
       "title": "Občan první jakosti",
@@ -13084,7 +13086,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:10:20.705761"
+      "scraped_at": "2026-11-29T11:56:15.521864"
     },
     {
       "title": "Celebrity",
@@ -13105,7 +13107,7 @@
           "time": "20:00"
         }
       ],
-      "scraped_at": "2026-11-22T11:35:33.774560"
+      "scraped_at": "2026-11-29T12:20:18.270575"
     },
     {
       "title": "Slučitelné díly",
@@ -13121,7 +13123,7 @@
       "rating_confidence": "full",
       "dates": [
         {
-          "text": "30.11 | 19:00 | Young adult krimi; 15+",
+          "text": "30.11 | 19:00 | Young adult krimi; 15+; Black Friday; Black Friday: sleva 50 % s kódem BLACK26. Platí jen 27.–29. 11. 2026 do neděle 23:59. V nákupním košíku u každé vstupenky klikněte na „vyberte si slevu“ a zadejte BLACK26.",
           "date": "2026-11-30",
           "time": "19:00"
         },
@@ -13141,7 +13143,7 @@
           "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:20:34.409044"
+      "scraped_at": "2026-11-29T13:01:37.316149"
     },
     {
       "title": "Eva!",
@@ -13157,19 +13159,14 @@
       "rating_confidence": "full",
       "dates": [
         {
-          "text": "25.11 | 19:00",
-          "date": "2026-11-25",
-          "time": "19:00"
-        },
-        {
-          "text": "27.11 | 14:30 | zadáno",
-          "date": "2026-11-27",
-          "time": "14:30"
-        },
-        {
           "text": "29.12 | 17:00",
           "date": "2026-12-29",
           "time": "17:00"
+        },
+        {
+          "text": "8.1 | 19:00 | zadáno",
+          "date": "2027-01-08",
+          "time": "19:00"
         },
         {
           "text": "23.1 | 19:00",
@@ -13180,9 +13177,61 @@
           "text": "16.2 | 19:00",
           "date": "2027-02-16",
           "time": "19:00"
+        },
+        {
+          "text": "18.3 | 19:00",
+          "date": "2027-03-18",
+          "time": "19:00"
+        },
+        {
+          "text": "21.4 | 19:00",
+          "date": "2027-04-21",
+          "time": "19:00"
         }
       ],
-      "scraped_at": "2026-11-22T12:35:00.526292"
+      "scraped_at": "2026-11-29T13:17:15.868595"
+    },
+    {
+      "title": "Bílá Voda",
+      "theater_name": "Národní divadlo",
+      "city": "Praha",
+      "region": "Praha",
+      "source_url": "https://www.i-divadlo.cz/divadlo/narodni-divadlo/bila-voda",
+      "editorial_rating": 69.0,
+      "user_rating": 73.0,
+      "cqi": 70.2,
+      "review_count": 88,
+      "is_critic_verified": true,
+      "rating_confidence": "full",
+      "dates": [
+        {
+          "text": "18.12 | 19:00 | Anglické titulky",
+          "date": "2026-12-18",
+          "time": "19:00"
+        }
+      ],
+      "scraped_at": "2026-11-29T11:34:15.701254"
+    },
+    {
+      "title": "Krkavci",
+      "theater_name": "Dejvické divadlo",
+      "city": "Praha",
+      "region": "Praha",
+      "source_url": "https://www.i-divadlo.cz/divadlo/dejvicke-divadlo/krkavci",
+      "editorial_rating": 72.0,
+      "user_rating": 66.0,
+      "cqi": 70.2,
+      "review_count": 56,
+      "is_critic_verified": true,
+      "rating_confidence": "full",
+      "dates": [
+        {
+          "text": "6.12 | 19:30 | vyprodáno",
+          "date": "2026-12-06",
+          "time": "19:30"
+        }
+      ],
+      "scraped_at": "2026-11-29T11:41:27.367181"
     }
   ]
 }
